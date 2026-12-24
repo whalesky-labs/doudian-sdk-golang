@@ -25,6 +25,7 @@
   <a href="docs/api.md">接口索引</a> ·
   <a href="#接入指南">接入指南</a> ·
   <a href="#从旧目录升级">迁移说明</a> ·
+  <a href="CHANGELOG.md">变更记录</a> ·
   <a href="#参与贡献">参与贡献</a>
 </p>
 
@@ -201,7 +202,9 @@ SDK 对每次业务调用发送一次请求。写操作超时后，先查询业�
 
 欢迎通过 Issue 报告问题、提出接口需求，或提交 Pull Request。报告问题时请附上 Go 版本、SDK 版本或提交号、平台接口路径、预期结果和脱敏后的最小复现代码。[GitHub Issues](https://github.com/whalesky-labs/doudian-sdk-golang/issues) · [贡献指南](CONTRIBUTING.md)
 
-在仓库根目录执行与 GitHub Actions 相同的检查。
+提交时将改动归纳到 `CHANGELOG.md` 的 `[Unreleased]`，与代码一起暂存后运行 `make changelog-check`。发布工作流会将这些条目作为 GitHub Release 正文。[变更记录维护流程](CONTRIBUTING.md#变更记录)
+
+在仓库根目录执行 SDK 检查。
 
 ```sh
 make check    # 依赖、格式、编译、静态检查和竞态测试

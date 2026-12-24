@@ -22,23 +22,40 @@ make check
 
 生成器按接口路径分组，保留字段注释和 JSON 名称。对照 `git status` 与 `git diff` 检查新增和删除的分组、字段类型、可选性、接口索引及上游版本。接口数量变化时同步更新 `catalog_test.go` 中的基线。`check-generated` 仅比较文件，发现差异时返回非零状态。
 
-## 提交与版本
+## 变更记录
 
-在 [CHANGELOG.md](CHANGELOG.md) 的 Unreleased 中记录变更和兼容性。为协议修改添加合成样本，覆盖正常响应和失败分支。请勿提交应用凭据、真实订单、原始下载包或本地配置。
+每次提交前查看 `git diff --cached`，将同一行为的实现、测试和文档归纳为一条用户或维护者能理解的说明，和改动一起提交到 [CHANGELOG.md](CHANGELOG.md) 的 `## [Unreleased]`。补充适用场景、可观察的结果以及需要调用方采取的迁移步骤。提交前移除示例中的真实凭据和订单信息。
+
+使用 `新增`、`优化`、`修复`、`变更`、`安全`、`废弃`、`移除` 中有内容的分类，每个分类只出现一次，每条说明写成一行。例如，以下条目描述了旧调用方需要做的调整。
+
+```markdown
+### 变更
+
+- 订单包迁至 `services/order`。更新导入路径后，可继续调用 `client.Order.SearchList`。
+```
+
+变更记录工具使用 Python 3.9 及以上版本的标准库。首次提交前或有新版本发布时，使用已登录的 GitHub CLI 和本地标签同步历史。同步命令读取 GitHub Release 的 UTC 发布时间，核对本地标签源码，移走已发布的条目，并保留新写的内容。
+
+```sh
+git fetch origin --tags
+make changelog-sync
+```
+
+暂存本次改动和 `CHANGELOG.md` 后运行 `make changelog-check`。检查以 Git 暂存区为准。分支推送和拉取请求还会逐个检查本次范围内的非合并提交，报告缺少摘要的提交号。单独整理变更记录时只检查内容和格式。
 
 ## 发布版本
 
-[CI](.github/workflows/ci.yml) 在分支推送和拉取请求时使用 Go 1.24.x 和当前稳定版运行 `make check`、`make example`。Go 模块版本取自仓库的 Git 标签，`internal/api/version_gen.go` 记录上游 SDK 的版本。
+[CI](.github/workflows/ci.yml) 检查变更记录，并使用 Go 1.24.x 和当前稳定版执行 `make check` 与 `make example`。Go 模块版本取自 Git 标签，`internal/api/version_gen.go` 记录上游 SDK 的版本。
 
-1. 核对上游来源和分发条款，将 `Unreleased` 中的改动整理到 `## vX.Y.Z - YYYY-MM-DD` 标题下。预发布版本可使用 `v1.0.0-rc.1` 这类标签。
-2. 将变更合入 `main`，确认目标提交的 CI 通过。推送标签后，Go 模块代理即可获取该版本。发布前请核对标签名和提交号。
-3. 在本地检出已验证的提交，创建标签并推送该标签。例如，首次发布使用以下命令。
+1. 核对上游来源和分发条款。执行 `make changelog-sync`，确认历史版本已归档，所有待发布内容都在 `[Unreleased]`。
+2. 使用 `make release-notes TAG=v0.1.1` 预览下个版本的正文。查阅历史版本时，将 `TAG` 设为已经归档的标签。
+3. 提交变更并确认 `main` 上的目标提交通过 CI。检出该提交后推送版本标签。以下命令发布 `v0.1.1`。
 
 ```sh
-git tag v0.1.0 HEAD
-git push origin refs/tags/v0.1.0
+git tag v0.1.1 HEAD
+git push origin refs/tags/v0.1.1
 ```
 
-[发布工作流](.github/workflows/release.yml) 校验标签并复用 CI。当前模块路径支持 `v0` 和 `v1`，标签需包含主版本、次版本和补丁版本。测试通过后，工作流将对应版本的更新记录与 GitHub 自动生成的说明合并，创建 GitHub Release。含预发布后缀的标签会标为 Pre-release。
+[发布工作流](.github/workflows/release.yml) 校验标签并复用 CI。当前模块路径支持 `v0` 和 `v1`，含预发布后缀的标签（例如 `v1.0.0-rc.1`）会标记为 Pre-release。标签提交中的 `[Unreleased]` 分类与条目直接构成 Release 正文。未发布区为空时，工作流会停止创建 Release。推送标签后，Go 模块代理即可获取该版本。
 
-工作流随后在独立模块中通过 `proxy.golang.org` 安装并编译指定版本，检查 pkg.go.dev 文档页。文档索引可能延迟，请从任务摘要查看链接。若代理同步延迟导致安装失败，可在 GitHub Actions 中重跑失败的任务。已发布的版本需要修复时请递增版本号并创建新标签。
+发布后，工作流通过 `proxy.golang.org` 在独立模块中安装并编译指定版本，检查 pkg.go.dev 文档页。若代理同步延迟，可重跑失败的验证任务。下一次提交前执行 `make changelog-sync` 将本次正文和源码提交归档。已发布的源码需要修复时请递增版本号并创建新标签。

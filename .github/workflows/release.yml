@@ -61,14 +61,13 @@ jobs:
           fi
 
           notes="$RUNNER_TEMP/notes.md"
-          printf '`go get %s@%s`\n\n' "github.com/$GITHUB_REPOSITORY" "$tag" > "$notes"
-          awk -v tag="$tag" '/^## / { include = ($2 == tag); next } include' CHANGELOG.md >> "$notes"
+          python3 scripts/release_changelog.py notes --tag "$tag" > "$notes"
 
           flags=()
           if [[ "$tag" == *-* ]]; then
             flags+=(--prerelease)
           fi
-          gh release create "$tag" --verify-tag --title "$tag" --generate-notes \
+          gh release create "$tag" --verify-tag --title "$tag" \
             --notes-file "$notes" "${flags[@]}"
 
   verify:
