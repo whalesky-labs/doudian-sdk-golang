@@ -1,6 +1,6 @@
 SDK_SOURCE ?= .upstream
 
-.PHONY: generate check-generated check test example
+.PHONY: generate check-generated check test example changelog-check changelog-sync release-notes
 
 generate:
 	go run ./cmd/sdkgen -source "$(SDK_SOURCE)"
@@ -24,3 +24,12 @@ example:
 	go run ./examples/auth
 	go run ./examples/order
 	go run ./examples/webhook
+
+changelog-check:
+	@python3 scripts/release_changelog.py staged
+
+changelog-sync:
+	@python3 scripts/release_changelog.py sync
+
+release-notes:
+	@python3 scripts/release_changelog.py notes --tag "$$TAG"
