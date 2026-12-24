@@ -78,11 +78,18 @@ func New(key, secret string, options ...Option) *Client {
 	return &Client{key: key, secret: secret, http: client, invalid: cfg.invalid}
 }
 
+// Service binds a generated service to its application's shared HTTP client.
+// Its private field keeps construction inside the SDK.
+type Service struct{ client *Client }
+
+func (c *Client) Service() *Service { return &Service{client: c} }
+
 // Call encodes and signs one logical request. Write operations are never retried by the SDK.
-func Call[T, P any](ctx context.Context, c *Client, path, token string, params *P) (*T, error) {
-	if c == nil {
+func Call[T, P any](ctx context.Context, service *Service, path, token string, params *P) (*T, error) {
+	if service == nil || service.client == nil {
 		return nil, &ValidationError{Field: "client"}
 	}
+	c := service.client
 	if c.invalid != "" {
 		return nil, &ValidationError{Field: c.invalid}
 	}

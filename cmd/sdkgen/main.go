@@ -8,6 +8,7 @@ import (
 	"go/format"
 	"os"
 	"path/filepath"
+	"regexp"
 	"sort"
 	"strings"
 	"text/template"
@@ -27,7 +28,7 @@ func (s *Service) {{.Method}}(r *http.Request) (*{{.Params}}, error) {
 {{else}}
 // {{.Method}} calls {{.Path}}.
 func (s *Service) {{.Method}}(ctx context.Context, {{if ne .Group "Auth"}}accessToken string, {{end}}params *{{.Params}}) (*{{.Result}},error) {
- return api.Call[{{.Result}}](ctx,s.client,"{{.Path}}",{{if eq .Group "Auth"}}""{{else}}accessToken{{end}},params)
+ return api.Call[{{.Result}}](ctx,(*api.Service)(s),"{{.Path}}",{{if eq .Group "Auth"}}""{{else}}accessToken{{end}},params)
 }
 {{end}}
 `))
@@ -83,6 +84,35 @@ func run(source string, check bool) error {
 	return syncFiles(files, check)
 }
 
+var (
+	acronymBoundary = regexp.MustCompile(`([A-Z]+)([A-Z][a-z])`)
+	wordBoundary    = regexp.MustCompile(`([a-z0-9])([A-Z])`)
+)
+
+func methodFile(method string) string {
+	name := acronymBoundary.ReplaceAllString(method, "${1}_$2")
+	name = wordBoundary.ReplaceAllString(name, "${1}_$2")
+	return strings.ToLower(name) + "_gen.go"
+}
+
+func renderMethod(pkg string, e endpoint) ([]byte, error) {
+	var code strings.Builder
+	fmt.Fprintf(&code, "%spackage %s\n\nimport (\n", header, pkg)
+	if e.SPI {
+		fmt.Fprintln(&code, `"net/http"`)
+	} else {
+		fmt.Fprintf(&code, "\"context\"\n\n%q\n", module+"/internal/api")
+		if strings.Contains(e.Types, "types.ID") {
+			fmt.Fprintf(&code, "%q\n", module+"/types")
+		}
+	}
+	code.WriteString(")\n")
+	if err := methodTemplate.Execute(&code, e); err != nil {
+		return nil, err
+	}
+	return []byte(code.String()), nil
+}
+
 func render(groups map[string][]endpoint) (map[string][]byte, error) {
 	files := map[string][]byte{}
 	var imports, fields, init, index strings.Builder
@@ -94,52 +124,51 @@ func render(groups map[string][]endpoint) (map[string][]byte, error) {
 	fmt.Fprint(&index, indexHeader+"# 抖店 SDK 接口索引\n\n方法返回对应的 Result 指针和 error。SPI 方法验签后返回 Params 指针和 error。\n\n")
 	for _, group := range keys {
 		pkg := strings.ToLower(group)
-		fmt.Fprintf(&imports, "%q\n", module+"/"+pkg)
-		fmt.Fprintf(&fields, "%s *%s.Service\n", group, pkg)
-		if group == "SPI" {
-			fmt.Fprintln(&init, "SPI: spi.New(key,secret),")
-		} else {
-			fmt.Fprintf(&init, "%s: %s.NewService(engine),\n", group, pkg)
+		dir := "services/" + pkg
+		if group == "Auth" || group == "SPI" {
+			dir = pkg
 		}
-		var body strings.Builder
+		fmt.Fprintf(&imports, "%q\n", module+"/"+dir)
+		fmt.Fprintf(&fields, "%s *%s.Service\n", group, pkg)
 		fmt.Fprintf(&index, "## %s\n\n", group)
 		if group == "SPI" {
+			fmt.Fprintln(&init, "SPI: spi.New(key,secret),")
 			fmt.Fprint(&index, "| 验签方法 | 请求 | 响应数据 |\n|---|---|---|\n")
 		} else {
+			serviceFile := dir + "/service_gen.go"
+			if _, exists := files[serviceFile]; exists {
+				return nil, fmt.Errorf("duplicate service package %s", dir)
+			}
+			files[serviceFile] = []byte(header + fmt.Sprintf(`// Package %s provides the DouDian %s API.
+// Use client.%s on a client created with doudian.NewClient.
+package %s
+
+import %q
+
+// Service groups the %s operations of one application.
+type Service api.Service
+`, pkg, group, group, pkg, module+"/internal/api", group))
+			fmt.Fprintf(&init, "%s: (*%s.Service)(engine.Service()),\n", group, pkg)
 			fmt.Fprint(&index, "| 路径 | 方法 | 参数 |\n|---|---|---|\n")
 		}
-		filename := pkg + "/api_gen.go"
 		for _, e := range groups[group] {
-			if err := methodTemplate.Execute(&body, e); err != nil {
+			filename := dir + "/" + methodFile(e.Method)
+			if _, exists := files[filename]; exists {
+				return nil, fmt.Errorf("duplicate output %s for %s.%s", filename, group, e.Method)
+			}
+			code, err := renderMethod(pkg, e)
+			if err != nil {
 				return nil, err
 			}
-			link := fmt.Sprintf("https://pkg.go.dev/%s/%s#Service.%s", module, pkg, e.Method)
+			files[filename] = code
+			link := fmt.Sprintf("https://pkg.go.dev/%s/%s#Service.%s", module, dir, e.Method)
 			if e.SPI {
-				fmt.Fprintf(&index, "| [SPI.%s](%s) | %s | %s |\n", e.Method, link, e.Params, e.Result)
+				fmt.Fprintf(&index, "| [SPI.%s](%s) | [%s](../%s) | %s |\n", e.Method, link, e.Params, filename, e.Result)
 			} else {
 				fmt.Fprintf(&index, "| %s | [%s.%s](%s) | [%s.%s](../%s) |\n", e.Path, group, e.Method, link, pkg, e.Params, filename)
 			}
 		}
 		index.WriteString("\n")
-		var code strings.Builder
-		fmt.Fprintf(&code, "%spackage %s\nimport (\n", header, pkg)
-		if group == "SPI" {
-			code.WriteString("\"net/http\"\n)\n")
-		} else {
-			fmt.Fprintf(&code, "\"context\"\n\n%q\n", module+"/internal/api")
-			if strings.Contains(body.String(), "types.ID") {
-				fmt.Fprintf(&code, "%q\n", module+"/types")
-			}
-			code.WriteString(`)
-// Service groups operations for one application.
-type Service struct { client *api.Client }
-
-// NewService is used by doudian.NewClient.
-func NewService(client *api.Client) *Service { return &Service{client:client} }
-`)
-		}
-		code.WriteString(body.String())
-		files[filename] = []byte(code.String())
 	}
 	files["client_gen.go"] = []byte(header + fmt.Sprintf(`package doudian
 import (
@@ -161,7 +190,7 @@ func NewClient(key,secret string, options ...Option) *Client {
  Webhook:webhook.New(key,secret),
  }
 }
-`, imports.String(), fields.String(), init.String()))
+`, strings.TrimSpace(imports.String()), fields.String(), init.String()))
 	for name, src := range files {
 		data, err := format.Source(src)
 		if err != nil {
@@ -175,14 +204,16 @@ func NewClient(key,secret string, options ...Option) *Client {
 
 // Build and validate every file in memory first. Only replace generator-owned files.
 func syncFiles(files map[string][]byte, check bool) error {
-	existing, err := filepath.Glob("*/api_gen.go")
-	if err != nil {
-		return err
-	}
-	for _, name := range existing {
-		name = filepath.ToSlash(name)
-		if _, ok := files[name]; !ok {
-			files[name] = nil
+	for _, pattern := range []string{"services/*/*_gen.go", "auth/*_gen.go", "spi/*_gen.go", "*/api_gen.go"} {
+		existing, err := filepath.Glob(pattern)
+		if err != nil {
+			return err
+		}
+		for _, name := range existing {
+			name = filepath.ToSlash(name)
+			if _, ok := files[name]; !ok {
+				files[name] = nil
+			}
 		}
 	}
 	var changed []string
@@ -195,6 +226,9 @@ func syncFiles(files map[string][]byte, check bool) error {
 			continue
 		}
 		if err == nil && !bytes.HasPrefix(previous, []byte(header)) && !bytes.HasPrefix(previous, []byte(indexHeader)) {
+			if data == nil {
+				continue
+			}
 			return fmt.Errorf("refusing to overwrite %s", name)
 		}
 		changed = append(changed, name)

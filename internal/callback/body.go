@@ -1,3 +1,4 @@
+// Package callback limits incoming Webhook and SPI request bodies.
 package callback
 
 import (

@@ -3,38 +3,37 @@
 package doudian
 
 import (
-	"github.com/whalesky-labs/doudian-sdk-golang/address"
-	"github.com/whalesky-labs/doudian-sdk-golang/aftersale"
-	"github.com/whalesky-labs/doudian-sdk-golang/alliance"
-	"github.com/whalesky-labs/doudian-sdk-golang/antispam"
 	"github.com/whalesky-labs/doudian-sdk-golang/auth"
-	"github.com/whalesky-labs/doudian-sdk-golang/brand"
-	"github.com/whalesky-labs/doudian-sdk-golang/buyin"
-	"github.com/whalesky-labs/doudian-sdk-golang/coupons"
-	"github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion"
-	"github.com/whalesky-labs/doudian-sdk-golang/freighttemplate"
-	"github.com/whalesky-labs/doudian-sdk-golang/instantshopping"
-	"github.com/whalesky-labs/doudian-sdk-golang/logistics"
-	"github.com/whalesky-labs/doudian-sdk-golang/material"
-	"github.com/whalesky-labs/doudian-sdk-golang/member"
-	"github.com/whalesky-labs/doudian-sdk-golang/open"
-	"github.com/whalesky-labs/doudian-sdk-golang/opencloud"
-	"github.com/whalesky-labs/doudian-sdk-golang/order"
-	"github.com/whalesky-labs/doudian-sdk-golang/product"
-	"github.com/whalesky-labs/doudian-sdk-golang/promise"
-	"github.com/whalesky-labs/doudian-sdk-golang/rights"
-	"github.com/whalesky-labs/doudian-sdk-golang/security"
-	"github.com/whalesky-labs/doudian-sdk-golang/shop"
-	"github.com/whalesky-labs/doudian-sdk-golang/sku"
-	"github.com/whalesky-labs/doudian-sdk-golang/sms"
-	"github.com/whalesky-labs/doudian-sdk-golang/spi"
-	"github.com/whalesky-labs/doudian-sdk-golang/spu"
-	"github.com/whalesky-labs/doudian-sdk-golang/supplycenter"
-	"github.com/whalesky-labs/doudian-sdk-golang/test"
-	"github.com/whalesky-labs/doudian-sdk-golang/topup"
-	"github.com/whalesky-labs/doudian-sdk-golang/warehouse"
-
 	"github.com/whalesky-labs/doudian-sdk-golang/internal/api"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/address"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/aftersale"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/alliance"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/antispam"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/brand"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/buyin"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/coupons"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/freighttemplate"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/instantshopping"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/logistics"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/material"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/member"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/open"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/opencloud"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/order"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/product"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/promise"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/rights"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/security"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/shop"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/sku"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/sms"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/spu"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/supplycenter"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/test"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/topup"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/warehouse"
+	"github.com/whalesky-labs/doudian-sdk-golang/spi"
 	"github.com/whalesky-labs/doudian-sdk-golang/webhook"
 )
 
@@ -78,36 +77,36 @@ type Client struct {
 func NewClient(key, secret string, options ...Option) *Client {
 	engine := api.New(key, secret, options...)
 	return &Client{
-		Address:         address.NewService(engine),
-		AfterSale:       aftersale.NewService(engine),
-		Alliance:        alliance.NewService(engine),
-		Antispam:        antispam.NewService(engine),
-		Auth:            auth.NewService(engine),
-		Brand:           brand.NewService(engine),
-		Buyin:           buyin.NewService(engine),
-		Coupons:         coupons.NewService(engine),
-		Cpaypromotion:   cpaypromotion.NewService(engine),
-		FreightTemplate: freighttemplate.NewService(engine),
-		InstantShopping: instantshopping.NewService(engine),
-		Logistics:       logistics.NewService(engine),
-		Material:        material.NewService(engine),
-		Member:          member.NewService(engine),
-		Open:            open.NewService(engine),
-		OpenCloud:       opencloud.NewService(engine),
-		Order:           order.NewService(engine),
-		Product:         product.NewService(engine),
-		Promise:         promise.NewService(engine),
-		Rights:          rights.NewService(engine),
-		SKU:             sku.NewService(engine),
-		SMS:             sms.NewService(engine),
+		Address:         (*address.Service)(engine.Service()),
+		AfterSale:       (*aftersale.Service)(engine.Service()),
+		Alliance:        (*alliance.Service)(engine.Service()),
+		Antispam:        (*antispam.Service)(engine.Service()),
+		Auth:            (*auth.Service)(engine.Service()),
+		Brand:           (*brand.Service)(engine.Service()),
+		Buyin:           (*buyin.Service)(engine.Service()),
+		Coupons:         (*coupons.Service)(engine.Service()),
+		Cpaypromotion:   (*cpaypromotion.Service)(engine.Service()),
+		FreightTemplate: (*freighttemplate.Service)(engine.Service()),
+		InstantShopping: (*instantshopping.Service)(engine.Service()),
+		Logistics:       (*logistics.Service)(engine.Service()),
+		Material:        (*material.Service)(engine.Service()),
+		Member:          (*member.Service)(engine.Service()),
+		Open:            (*open.Service)(engine.Service()),
+		OpenCloud:       (*opencloud.Service)(engine.Service()),
+		Order:           (*order.Service)(engine.Service()),
+		Product:         (*product.Service)(engine.Service()),
+		Promise:         (*promise.Service)(engine.Service()),
+		Rights:          (*rights.Service)(engine.Service()),
+		SKU:             (*sku.Service)(engine.Service()),
+		SMS:             (*sms.Service)(engine.Service()),
 		SPI:             spi.New(key, secret),
-		SPU:             spu.NewService(engine),
-		Security:        security.NewService(engine),
-		Shop:            shop.NewService(engine),
-		SupplyCenter:    supplycenter.NewService(engine),
-		Test:            test.NewService(engine),
-		Topup:           topup.NewService(engine),
-		Warehouse:       warehouse.NewService(engine),
+		SPU:             (*spu.Service)(engine.Service()),
+		Security:        (*security.Service)(engine.Service()),
+		Shop:            (*shop.Service)(engine.Service()),
+		SupplyCenter:    (*supplycenter.Service)(engine.Service()),
+		Test:            (*test.Service)(engine.Service()),
+		Topup:           (*topup.Service)(engine.Service()),
+		Warehouse:       (*warehouse.Service)(engine.Service()),
 
 		Webhook: webhook.New(key, secret),
 	}

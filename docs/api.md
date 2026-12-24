@@ -8,470 +8,470 @@
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /address/addAftersaleStrategy | [Address.AddAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.AddAftersaleStrategy) | [address.AddAftersaleStrategyParams](../address/api_gen.go) |
-| /address/areaList | [Address.AreaList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.AreaList) | [address.AreaListParams](../address/api_gen.go) |
-| /address/create | [Address.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.Create) | [address.CreateParams](../address/api_gen.go) |
-| /address/delAftersaleAddress | [Address.DelAftersaleAddress](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.DelAftersaleAddress) | [address.DelAftersaleAddressParams](../address/api_gen.go) |
-| /address/delAftersaleStrategy | [Address.DelAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.DelAftersaleStrategy) | [address.DelAftersaleStrategyParams](../address/api_gen.go) |
-| /address/getAftersaleStrategy | [Address.GetAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.GetAftersaleStrategy) | [address.GetAftersaleStrategyParams](../address/api_gen.go) |
-| /address/getAreasByProvince | [Address.GetAreasByProvince](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.GetAreasByProvince) | [address.GetAreasByProvinceParams](../address/api_gen.go) |
-| /address/getProvince | [Address.GetProvince](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.GetProvince) | [address.GetProvinceParams](../address/api_gen.go) |
-| /address/list | [Address.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.List) | [address.ListParams](../address/api_gen.go) |
-| /address/listAftersaleStrategy | [Address.ListAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.ListAftersaleStrategy) | [address.ListAftersaleStrategyParams](../address/api_gen.go) |
-| /address/listStrategyBindProducts | [Address.ListStrategyBindProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.ListStrategyBindProducts) | [address.ListStrategyBindProductsParams](../address/api_gen.go) |
-| /address/provinceList | [Address.ProvinceList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.ProvinceList) | [address.ProvinceListParams](../address/api_gen.go) |
-| /address/update | [Address.Update](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.Update) | [address.UpdateParams](../address/api_gen.go) |
-| /address/updateAftersaleStrategy | [Address.UpdateAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/address#Service.UpdateAftersaleStrategy) | [address.UpdateAftersaleStrategyParams](../address/api_gen.go) |
+| /address/addAftersaleStrategy | [Address.AddAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.AddAftersaleStrategy) | [address.AddAftersaleStrategyParams](../services/address/add_aftersale_strategy_gen.go) |
+| /address/areaList | [Address.AreaList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.AreaList) | [address.AreaListParams](../services/address/area_list_gen.go) |
+| /address/create | [Address.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.Create) | [address.CreateParams](../services/address/create_gen.go) |
+| /address/delAftersaleAddress | [Address.DelAftersaleAddress](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.DelAftersaleAddress) | [address.DelAftersaleAddressParams](../services/address/del_aftersale_address_gen.go) |
+| /address/delAftersaleStrategy | [Address.DelAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.DelAftersaleStrategy) | [address.DelAftersaleStrategyParams](../services/address/del_aftersale_strategy_gen.go) |
+| /address/getAftersaleStrategy | [Address.GetAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.GetAftersaleStrategy) | [address.GetAftersaleStrategyParams](../services/address/get_aftersale_strategy_gen.go) |
+| /address/getAreasByProvince | [Address.GetAreasByProvince](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.GetAreasByProvince) | [address.GetAreasByProvinceParams](../services/address/get_areas_by_province_gen.go) |
+| /address/getProvince | [Address.GetProvince](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.GetProvince) | [address.GetProvinceParams](../services/address/get_province_gen.go) |
+| /address/list | [Address.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.List) | [address.ListParams](../services/address/list_gen.go) |
+| /address/listAftersaleStrategy | [Address.ListAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.ListAftersaleStrategy) | [address.ListAftersaleStrategyParams](../services/address/list_aftersale_strategy_gen.go) |
+| /address/listStrategyBindProducts | [Address.ListStrategyBindProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.ListStrategyBindProducts) | [address.ListStrategyBindProductsParams](../services/address/list_strategy_bind_products_gen.go) |
+| /address/provinceList | [Address.ProvinceList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.ProvinceList) | [address.ProvinceListParams](../services/address/province_list_gen.go) |
+| /address/update | [Address.Update](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.Update) | [address.UpdateParams](../services/address/update_gen.go) |
+| /address/updateAftersaleStrategy | [Address.UpdateAftersaleStrategy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/address#Service.UpdateAftersaleStrategy) | [address.UpdateAftersaleStrategyParams](../services/address/update_aftersale_strategy_gen.go) |
 
 ## AfterSale
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /afterSale/CancelSendGoodsSuccess | [AfterSale.CancelSendGoodsSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.CancelSendGoodsSuccess) | [aftersale.CancelSendGoodsSuccessParams](../aftersale/api_gen.go) |
-| /afterSale/Detail | [AfterSale.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.Detail) | [aftersale.DetailParams](../aftersale/api_gen.go) |
-| /afterSale/List | [AfterSale.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.List) | [aftersale.ListParams](../aftersale/api_gen.go) |
-| /afterSale/OpenAfterSaleChannel | [AfterSale.OpenAfterSaleChannel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.OpenAfterSaleChannel) | [aftersale.OpenAfterSaleChannelParams](../aftersale/api_gen.go) |
-| /afterSale/addOrderRemark | [AfterSale.AddOrderRemark](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.AddOrderRemark) | [aftersale.AddOrderRemarkParams](../aftersale/api_gen.go) |
-| /afterSale/applyLogisticsIntercept | [AfterSale.ApplyLogisticsIntercept](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.ApplyLogisticsIntercept) | [aftersale.ApplyLogisticsInterceptParams](../aftersale/api_gen.go) |
-| /afterSale/fillLogistics | [AfterSale.FillLogistics](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.FillLogistics) | [aftersale.FillLogisticsParams](../aftersale/api_gen.go) |
-| /afterSale/openOutAfterSale | [AfterSale.OpenOutAfterSale](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.OpenOutAfterSale) | [aftersale.OpenOutAfterSaleParams](../aftersale/api_gen.go) |
-| /afterSale/operate | [AfterSale.Operate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.Operate) | [aftersale.OperateParams](../aftersale/api_gen.go) |
-| /afterSale/rejectReasonCodeList | [AfterSale.RejectReasonCodeList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.RejectReasonCodeList) | [aftersale.RejectReasonCodeListParams](../aftersale/api_gen.go) |
-| /afterSale/returnGoodsToWareHouseSuccess | [AfterSale.ReturnGoodsToWareHouseSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.ReturnGoodsToWareHouseSuccess) | [aftersale.ReturnGoodsToWareHouseSuccessParams](../aftersale/api_gen.go) |
-| /afterSale/submitEvidence | [AfterSale.SubmitEvidence](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.SubmitEvidence) | [aftersale.SubmitEvidenceParams](../aftersale/api_gen.go) |
-| /afterSale/timeExtend | [AfterSale.TimeExtend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/aftersale#Service.TimeExtend) | [aftersale.TimeExtendParams](../aftersale/api_gen.go) |
+| /afterSale/CancelSendGoodsSuccess | [AfterSale.CancelSendGoodsSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.CancelSendGoodsSuccess) | [aftersale.CancelSendGoodsSuccessParams](../services/aftersale/cancel_send_goods_success_gen.go) |
+| /afterSale/Detail | [AfterSale.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.Detail) | [aftersale.DetailParams](../services/aftersale/detail_gen.go) |
+| /afterSale/List | [AfterSale.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.List) | [aftersale.ListParams](../services/aftersale/list_gen.go) |
+| /afterSale/OpenAfterSaleChannel | [AfterSale.OpenAfterSaleChannel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.OpenAfterSaleChannel) | [aftersale.OpenAfterSaleChannelParams](../services/aftersale/open_after_sale_channel_gen.go) |
+| /afterSale/addOrderRemark | [AfterSale.AddOrderRemark](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.AddOrderRemark) | [aftersale.AddOrderRemarkParams](../services/aftersale/add_order_remark_gen.go) |
+| /afterSale/applyLogisticsIntercept | [AfterSale.ApplyLogisticsIntercept](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.ApplyLogisticsIntercept) | [aftersale.ApplyLogisticsInterceptParams](../services/aftersale/apply_logistics_intercept_gen.go) |
+| /afterSale/fillLogistics | [AfterSale.FillLogistics](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.FillLogistics) | [aftersale.FillLogisticsParams](../services/aftersale/fill_logistics_gen.go) |
+| /afterSale/openOutAfterSale | [AfterSale.OpenOutAfterSale](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.OpenOutAfterSale) | [aftersale.OpenOutAfterSaleParams](../services/aftersale/open_out_after_sale_gen.go) |
+| /afterSale/operate | [AfterSale.Operate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.Operate) | [aftersale.OperateParams](../services/aftersale/operate_gen.go) |
+| /afterSale/rejectReasonCodeList | [AfterSale.RejectReasonCodeList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.RejectReasonCodeList) | [aftersale.RejectReasonCodeListParams](../services/aftersale/reject_reason_code_list_gen.go) |
+| /afterSale/returnGoodsToWareHouseSuccess | [AfterSale.ReturnGoodsToWareHouseSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.ReturnGoodsToWareHouseSuccess) | [aftersale.ReturnGoodsToWareHouseSuccessParams](../services/aftersale/return_goods_to_ware_house_success_gen.go) |
+| /afterSale/submitEvidence | [AfterSale.SubmitEvidence](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.SubmitEvidence) | [aftersale.SubmitEvidenceParams](../services/aftersale/submit_evidence_gen.go) |
+| /afterSale/timeExtend | [AfterSale.TimeExtend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/aftersale#Service.TimeExtend) | [aftersale.TimeExtendParams](../services/aftersale/time_extend_gen.go) |
 
 ## Alliance
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /alliance/getOrderList | [Alliance.GetOrderList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/alliance#Service.GetOrderList) | [alliance.GetOrderListParams](../alliance/api_gen.go) |
+| /alliance/getOrderList | [Alliance.GetOrderList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/alliance#Service.GetOrderList) | [alliance.GetOrderListParams](../services/alliance/get_order_list_gen.go) |
 
 ## Antispam
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /antispam/orderQuery | [Antispam.OrderQuery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/antispam#Service.OrderQuery) | [antispam.OrderQueryParams](../antispam/api_gen.go) |
-| /antispam/orderSend | [Antispam.OrderSend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/antispam#Service.OrderSend) | [antispam.OrderSendParams](../antispam/api_gen.go) |
-| /antispam/userLogin | [Antispam.UserLogin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/antispam#Service.UserLogin) | [antispam.UserLoginParams](../antispam/api_gen.go) |
+| /antispam/orderQuery | [Antispam.OrderQuery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/antispam#Service.OrderQuery) | [antispam.OrderQueryParams](../services/antispam/order_query_gen.go) |
+| /antispam/orderSend | [Antispam.OrderSend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/antispam#Service.OrderSend) | [antispam.OrderSendParams](../services/antispam/order_send_gen.go) |
+| /antispam/userLogin | [Antispam.UserLogin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/antispam#Service.UserLogin) | [antispam.UserLoginParams](../services/antispam/user_login_gen.go) |
 
 ## Auth
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /token/create | [Auth.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/auth#Service.Create) | [auth.CreateParams](../auth/api_gen.go) |
-| /token/refresh | [Auth.Refresh](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/auth#Service.Refresh) | [auth.RefreshParams](../auth/api_gen.go) |
+| /token/create | [Auth.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/auth#Service.Create) | [auth.CreateParams](../auth/create_gen.go) |
+| /token/refresh | [Auth.Refresh](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/auth#Service.Refresh) | [auth.RefreshParams](../auth/refresh_gen.go) |
 
 ## Brand
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /brand/convert | [Brand.Convert](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/brand#Service.Convert) | [brand.ConvertParams](../brand/api_gen.go) |
-| /brand/getSug | [Brand.GetSug](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/brand#Service.GetSug) | [brand.GetSugParams](../brand/api_gen.go) |
-| /brand/list | [Brand.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/brand#Service.List) | [brand.ListParams](../brand/api_gen.go) |
+| /brand/convert | [Brand.Convert](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/brand#Service.Convert) | [brand.ConvertParams](../services/brand/convert_gen.go) |
+| /brand/getSug | [Brand.GetSug](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/brand#Service.GetSug) | [brand.GetSugParams](../services/brand/get_sug_gen.go) |
+| /brand/list | [Brand.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/brand#Service.List) | [brand.ListParams](../services/brand/list_gen.go) |
 
 ## Buyin
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /buyin/allKolStrategyCreate | [Buyin.AllKolStrategyCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.AllKolStrategyCreate) | [buyin.AllKolStrategyCreateParams](../buyin/api_gen.go) |
-| /buyin/bindChannelProduct | [Buyin.BindChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.BindChannelProduct) | [buyin.BindChannelProductParams](../buyin/api_gen.go) |
-| /buyin/channelBindAuthors | [Buyin.ChannelBindAuthors](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.ChannelBindAuthors) | [buyin.ChannelBindAuthorsParams](../buyin/api_gen.go) |
-| /buyin/exclusivePlanAuthorOperate | [Buyin.ExclusivePlanAuthorOperate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.ExclusivePlanAuthorOperate) | [buyin.ExclusivePlanAuthorOperateParams](../buyin/api_gen.go) |
-| /buyin/instituteOrderPick | [Buyin.InstituteOrderPick](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.InstituteOrderPick) | [buyin.InstituteOrderPickParams](../buyin/api_gen.go) |
-| /buyin/kolStrategyEdit | [Buyin.KolStrategyEdit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.KolStrategyEdit) | [buyin.KolStrategyEditParams](../buyin/api_gen.go) |
-| /buyin/orientKolStrategyCreate | [Buyin.OrientKolStrategyCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.OrientKolStrategyCreate) | [buyin.OrientKolStrategyCreateParams](../buyin/api_gen.go) |
-| /buyin/promotionStrategyList | [Buyin.PromotionStrategyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.PromotionStrategyList) | [buyin.PromotionStrategyListParams](../buyin/api_gen.go) |
-| /buyin/queryShopAllianceOrder | [Buyin.QueryShopAllianceOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.QueryShopAllianceOrder) | [buyin.QueryShopAllianceOrderParams](../buyin/api_gen.go) |
-| /buyin/queryShopAllianceProducts | [Buyin.QueryShopAllianceProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.QueryShopAllianceProducts) | [buyin.QueryShopAllianceProductsParams](../buyin/api_gen.go) |
-| /buyin/queryShopSelfAuthors | [Buyin.QueryShopSelfAuthors](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.QueryShopSelfAuthors) | [buyin.QueryShopSelfAuthorsParams](../buyin/api_gen.go) |
-| /buyin/shopMultiSettlementOrders | [Buyin.ShopMultiSettlementOrders](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.ShopMultiSettlementOrders) | [buyin.ShopMultiSettlementOrdersParams](../buyin/api_gen.go) |
-| /buyin/simplePlan | [Buyin.SimplePlan](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.SimplePlan) | [buyin.SimplePlanParams](../buyin/api_gen.go) |
-| /buyin/strategyPromotionCreate | [Buyin.StrategyPromotionCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/buyin#Service.StrategyPromotionCreate) | [buyin.StrategyPromotionCreateParams](../buyin/api_gen.go) |
+| /buyin/allKolStrategyCreate | [Buyin.AllKolStrategyCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.AllKolStrategyCreate) | [buyin.AllKolStrategyCreateParams](../services/buyin/all_kol_strategy_create_gen.go) |
+| /buyin/bindChannelProduct | [Buyin.BindChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.BindChannelProduct) | [buyin.BindChannelProductParams](../services/buyin/bind_channel_product_gen.go) |
+| /buyin/channelBindAuthors | [Buyin.ChannelBindAuthors](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.ChannelBindAuthors) | [buyin.ChannelBindAuthorsParams](../services/buyin/channel_bind_authors_gen.go) |
+| /buyin/exclusivePlanAuthorOperate | [Buyin.ExclusivePlanAuthorOperate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.ExclusivePlanAuthorOperate) | [buyin.ExclusivePlanAuthorOperateParams](../services/buyin/exclusive_plan_author_operate_gen.go) |
+| /buyin/instituteOrderPick | [Buyin.InstituteOrderPick](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.InstituteOrderPick) | [buyin.InstituteOrderPickParams](../services/buyin/institute_order_pick_gen.go) |
+| /buyin/kolStrategyEdit | [Buyin.KolStrategyEdit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.KolStrategyEdit) | [buyin.KolStrategyEditParams](../services/buyin/kol_strategy_edit_gen.go) |
+| /buyin/orientKolStrategyCreate | [Buyin.OrientKolStrategyCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.OrientKolStrategyCreate) | [buyin.OrientKolStrategyCreateParams](../services/buyin/orient_kol_strategy_create_gen.go) |
+| /buyin/promotionStrategyList | [Buyin.PromotionStrategyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.PromotionStrategyList) | [buyin.PromotionStrategyListParams](../services/buyin/promotion_strategy_list_gen.go) |
+| /buyin/queryShopAllianceOrder | [Buyin.QueryShopAllianceOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.QueryShopAllianceOrder) | [buyin.QueryShopAllianceOrderParams](../services/buyin/query_shop_alliance_order_gen.go) |
+| /buyin/queryShopAllianceProducts | [Buyin.QueryShopAllianceProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.QueryShopAllianceProducts) | [buyin.QueryShopAllianceProductsParams](../services/buyin/query_shop_alliance_products_gen.go) |
+| /buyin/queryShopSelfAuthors | [Buyin.QueryShopSelfAuthors](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.QueryShopSelfAuthors) | [buyin.QueryShopSelfAuthorsParams](../services/buyin/query_shop_self_authors_gen.go) |
+| /buyin/shopMultiSettlementOrders | [Buyin.ShopMultiSettlementOrders](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.ShopMultiSettlementOrders) | [buyin.ShopMultiSettlementOrdersParams](../services/buyin/shop_multi_settlement_orders_gen.go) |
+| /buyin/simplePlan | [Buyin.SimplePlan](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.SimplePlan) | [buyin.SimplePlanParams](../services/buyin/simple_plan_gen.go) |
+| /buyin/strategyPromotionCreate | [Buyin.StrategyPromotionCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/buyin#Service.StrategyPromotionCreate) | [buyin.StrategyPromotionCreateParams](../services/buyin/strategy_promotion_create_gen.go) |
 
 ## Coupons
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /coupons/CertSyncFailedCancelOrder | [Coupons.CertSyncFailedCancelOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.CertSyncFailedCancelOrder) | [coupons.CertSyncFailedCancelOrderParams](../coupons/api_gen.go) |
-| /coupons/abandon | [Coupons.Abandon](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.Abandon) | [coupons.AbandonParams](../coupons/api_gen.go) |
-| /coupons/cancelVerify | [Coupons.CancelVerify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.CancelVerify) | [coupons.CancelVerifyParams](../coupons/api_gen.go) |
-| /coupons/certVerifyUpdate | [Coupons.CertVerifyUpdate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.CertVerifyUpdate) | [coupons.CertVerifyUpdateParams](../coupons/api_gen.go) |
-| /coupons/extendCertValidEndByOrder | [Coupons.ExtendCertValidEndByOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.ExtendCertValidEndByOrder) | [coupons.ExtendCertValidEndByOrderParams](../coupons/api_gen.go) |
-| /coupons/list | [Coupons.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.List) | [coupons.ListParams](../coupons/api_gen.go) |
-| /coupons/syncV2 | [Coupons.SyncV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.SyncV2) | [coupons.SyncV2Params](../coupons/api_gen.go) |
-| /coupons/verifyV2 | [Coupons.VerifyV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/coupons#Service.VerifyV2) | [coupons.VerifyV2Params](../coupons/api_gen.go) |
+| /coupons/CertSyncFailedCancelOrder | [Coupons.CertSyncFailedCancelOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.CertSyncFailedCancelOrder) | [coupons.CertSyncFailedCancelOrderParams](../services/coupons/cert_sync_failed_cancel_order_gen.go) |
+| /coupons/abandon | [Coupons.Abandon](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.Abandon) | [coupons.AbandonParams](../services/coupons/abandon_gen.go) |
+| /coupons/cancelVerify | [Coupons.CancelVerify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.CancelVerify) | [coupons.CancelVerifyParams](../services/coupons/cancel_verify_gen.go) |
+| /coupons/certVerifyUpdate | [Coupons.CertVerifyUpdate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.CertVerifyUpdate) | [coupons.CertVerifyUpdateParams](../services/coupons/cert_verify_update_gen.go) |
+| /coupons/extendCertValidEndByOrder | [Coupons.ExtendCertValidEndByOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.ExtendCertValidEndByOrder) | [coupons.ExtendCertValidEndByOrderParams](../services/coupons/extend_cert_valid_end_by_order_gen.go) |
+| /coupons/list | [Coupons.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.List) | [coupons.ListParams](../services/coupons/list_gen.go) |
+| /coupons/syncV2 | [Coupons.SyncV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.SyncV2) | [coupons.SyncV2Params](../services/coupons/sync_v2_gen.go) |
+| /coupons/verifyV2 | [Coupons.VerifyV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/coupons#Service.VerifyV2) | [coupons.VerifyV2Params](../services/coupons/verify_v2_gen.go) |
 
 ## Cpaypromotion
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /cpaypromotion/ecom/applyMerchantSettleBill | [Cpaypromotion.EcomApplyMerchantSettleBill](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion#Service.EcomApplyMerchantSettleBill) | [cpaypromotion.EcomApplyMerchantSettleBillParams](../cpaypromotion/api_gen.go) |
-| /cpaypromotion/ecom/downloadMerchantSettleBill | [Cpaypromotion.EcomDownloadMerchantSettleBill](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion#Service.EcomDownloadMerchantSettleBill) | [cpaypromotion.EcomDownloadMerchantSettleBillParams](../cpaypromotion/api_gen.go) |
-| /cpaypromotion/operateProductDiscount | [Cpaypromotion.OperateProductDiscount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion#Service.OperateProductDiscount) | [cpaypromotion.OperateProductDiscountParams](../cpaypromotion/api_gen.go) |
-| /cpaypromotion/queryProductCpayPromotionAndShopStatus | [Cpaypromotion.QueryProductCpayPromotionAndShopStatus](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion#Service.QueryProductCpayPromotionAndShopStatus) | [cpaypromotion.QueryProductCpayPromotionAndShopStatusParams](../cpaypromotion/api_gen.go) |
-| /cpaypromotion/signContract | [Cpaypromotion.SignContract](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/cpaypromotion#Service.SignContract) | [cpaypromotion.SignContractParams](../cpaypromotion/api_gen.go) |
+| /cpaypromotion/ecom/applyMerchantSettleBill | [Cpaypromotion.EcomApplyMerchantSettleBill](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion#Service.EcomApplyMerchantSettleBill) | [cpaypromotion.EcomApplyMerchantSettleBillParams](../services/cpaypromotion/ecom_apply_merchant_settle_bill_gen.go) |
+| /cpaypromotion/ecom/downloadMerchantSettleBill | [Cpaypromotion.EcomDownloadMerchantSettleBill](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion#Service.EcomDownloadMerchantSettleBill) | [cpaypromotion.EcomDownloadMerchantSettleBillParams](../services/cpaypromotion/ecom_download_merchant_settle_bill_gen.go) |
+| /cpaypromotion/operateProductDiscount | [Cpaypromotion.OperateProductDiscount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion#Service.OperateProductDiscount) | [cpaypromotion.OperateProductDiscountParams](../services/cpaypromotion/operate_product_discount_gen.go) |
+| /cpaypromotion/queryProductCpayPromotionAndShopStatus | [Cpaypromotion.QueryProductCpayPromotionAndShopStatus](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion#Service.QueryProductCpayPromotionAndShopStatus) | [cpaypromotion.QueryProductCpayPromotionAndShopStatusParams](../services/cpaypromotion/query_product_cpay_promotion_and_shop_status_gen.go) |
+| /cpaypromotion/signContract | [Cpaypromotion.SignContract](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/cpaypromotion#Service.SignContract) | [cpaypromotion.SignContractParams](../services/cpaypromotion/sign_contract_gen.go) |
 
 ## FreightTemplate
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /freightTemplate/create | [FreightTemplate.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/freighttemplate#Service.Create) | [freighttemplate.CreateParams](../freighttemplate/api_gen.go) |
-| /freightTemplate/detail | [FreightTemplate.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/freighttemplate#Service.Detail) | [freighttemplate.DetailParams](../freighttemplate/api_gen.go) |
-| /freightTemplate/list | [FreightTemplate.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/freighttemplate#Service.List) | [freighttemplate.ListParams](../freighttemplate/api_gen.go) |
-| /freightTemplate/update | [FreightTemplate.Update](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/freighttemplate#Service.Update) | [freighttemplate.UpdateParams](../freighttemplate/api_gen.go) |
+| /freightTemplate/create | [FreightTemplate.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/freighttemplate#Service.Create) | [freighttemplate.CreateParams](../services/freighttemplate/create_gen.go) |
+| /freightTemplate/detail | [FreightTemplate.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/freighttemplate#Service.Detail) | [freighttemplate.DetailParams](../services/freighttemplate/detail_gen.go) |
+| /freightTemplate/list | [FreightTemplate.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/freighttemplate#Service.List) | [freighttemplate.ListParams](../services/freighttemplate/list_gen.go) |
+| /freightTemplate/update | [FreightTemplate.Update](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/freighttemplate#Service.Update) | [freighttemplate.UpdateParams](../services/freighttemplate/update_gen.go) |
 
 ## InstantShopping
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /instantShopping/trade/freightCreate | [InstantShopping.TradeFreightCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/instantshopping#Service.TradeFreightCreate) | [instantshopping.TradeFreightCreateParams](../instantshopping/api_gen.go) |
-| /instantShopping/trade/freightDetail | [InstantShopping.TradeFreightDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/instantshopping#Service.TradeFreightDetail) | [instantshopping.TradeFreightDetailParams](../instantshopping/api_gen.go) |
-| /instantShopping/trade/freightList | [InstantShopping.TradeFreightList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/instantshopping#Service.TradeFreightList) | [instantshopping.TradeFreightListParams](../instantshopping/api_gen.go) |
-| /instantShopping/trade/freightUpdate | [InstantShopping.TradeFreightUpdate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/instantshopping#Service.TradeFreightUpdate) | [instantshopping.TradeFreightUpdateParams](../instantshopping/api_gen.go) |
+| /instantShopping/trade/freightCreate | [InstantShopping.TradeFreightCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/instantshopping#Service.TradeFreightCreate) | [instantshopping.TradeFreightCreateParams](../services/instantshopping/trade_freight_create_gen.go) |
+| /instantShopping/trade/freightDetail | [InstantShopping.TradeFreightDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/instantshopping#Service.TradeFreightDetail) | [instantshopping.TradeFreightDetailParams](../services/instantshopping/trade_freight_detail_gen.go) |
+| /instantShopping/trade/freightList | [InstantShopping.TradeFreightList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/instantshopping#Service.TradeFreightList) | [instantshopping.TradeFreightListParams](../services/instantshopping/trade_freight_list_gen.go) |
+| /instantShopping/trade/freightUpdate | [InstantShopping.TradeFreightUpdate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/instantshopping#Service.TradeFreightUpdate) | [instantshopping.TradeFreightUpdateParams](../services/instantshopping/trade_freight_update_gen.go) |
 
 ## Logistics
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /logistics/appendSubOrder | [Logistics.AppendSubOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.AppendSubOrder) | [logistics.AppendSubOrderParams](../logistics/api_gen.go) |
-| /logistics/cancelOrder | [Logistics.CancelOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.CancelOrder) | [logistics.CancelOrderParams](../logistics/api_gen.go) |
-| /logistics/createSFOrder | [Logistics.CreateSFOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.CreateSFOrder) | [logistics.CreateSFOrderParams](../logistics/api_gen.go) |
-| /logistics/customTemplateList | [Logistics.CustomTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.CustomTemplateList) | [logistics.CustomTemplateListParams](../logistics/api_gen.go) |
-| /logistics/deliveryNotice | [Logistics.DeliveryNotice](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.DeliveryNotice) | [logistics.DeliveryNoticeParams](../logistics/api_gen.go) |
-| /logistics/fetchBluetoothCmd | [Logistics.FetchBluetoothCmd](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.FetchBluetoothCmd) | [logistics.FetchBluetoothCmdParams](../logistics/api_gen.go) |
-| /logistics/getCustomTemplateList | [Logistics.GetCustomTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetCustomTemplateList) | [logistics.GetCustomTemplateListParams](../logistics/api_gen.go) |
-| /logistics/getDesignTemplateList | [Logistics.GetDesignTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetDesignTemplateList) | [logistics.GetDesignTemplateListParams](../logistics/api_gen.go) |
-| /logistics/getOutRange | [Logistics.GetOutRange](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetOutRange) | [logistics.GetOutRangeParams](../logistics/api_gen.go) |
-| /logistics/getRecommendedAndDeliveryExpressByOrder | [Logistics.GetRecommendedAndDeliveryExpressByOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetRecommendedAndDeliveryExpressByOrder) | [logistics.GetRecommendedAndDeliveryExpressByOrderParams](../logistics/api_gen.go) |
-| /logistics/getShopKey | [Logistics.GetShopKey](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetShopKey) | [logistics.GetShopKeyParams](../logistics/api_gen.go) |
-| /logistics/getUserDeliverServiceInfos | [Logistics.GetUserDeliverServiceInfos](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.GetUserDeliverServiceInfos) | [logistics.GetUserDeliverServiceInfosParams](../logistics/api_gen.go) |
-| /logistics/listShopNetsite | [Logistics.ListShopNetsite](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.ListShopNetsite) | [logistics.ListShopNetsiteParams](../logistics/api_gen.go) |
-| /logistics/merchant/confirmUpdateResult | [Logistics.MerchantConfirmUpdateResult](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.MerchantConfirmUpdateResult) | [logistics.MerchantConfirmUpdateResultParams](../logistics/api_gen.go) |
-| /logistics/merchant/updateCalendar | [Logistics.MerchantUpdateCalendar](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.MerchantUpdateCalendar) | [logistics.MerchantUpdateCalendarParams](../logistics/api_gen.go) |
-| /logistics/newCreateOrder | [Logistics.NewCreateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.NewCreateOrder) | [logistics.NewCreateOrderParams](../logistics/api_gen.go) |
-| /logistics/pushOnlineServiceConfig | [Logistics.PushOnlineServiceConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.PushOnlineServiceConfig) | [logistics.PushOnlineServiceConfigParams](../logistics/api_gen.go) |
-| /logistics/queryPackageRoute | [Logistics.QueryPackageRoute](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.QueryPackageRoute) | [logistics.QueryPackageRouteParams](../logistics/api_gen.go) |
-| /logistics/registerPackageRoute | [Logistics.RegisterPackageRoute](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.RegisterPackageRoute) | [logistics.RegisterPackageRouteParams](../logistics/api_gen.go) |
-| /logistics/templateList | [Logistics.TemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.TemplateList) | [logistics.TemplateListParams](../logistics/api_gen.go) |
-| /logistics/trackNoRouteDetail | [Logistics.TrackNoRouteDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.TrackNoRouteDetail) | [logistics.TrackNoRouteDetailParams](../logistics/api_gen.go) |
-| /logistics/updateOrder | [Logistics.UpdateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.UpdateOrder) | [logistics.UpdateOrderParams](../logistics/api_gen.go) |
-| /logistics/waybillApply | [Logistics.WaybillApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/logistics#Service.WaybillApply) | [logistics.WaybillApplyParams](../logistics/api_gen.go) |
+| /logistics/appendSubOrder | [Logistics.AppendSubOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.AppendSubOrder) | [logistics.AppendSubOrderParams](../services/logistics/append_sub_order_gen.go) |
+| /logistics/cancelOrder | [Logistics.CancelOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.CancelOrder) | [logistics.CancelOrderParams](../services/logistics/cancel_order_gen.go) |
+| /logistics/createSFOrder | [Logistics.CreateSFOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.CreateSFOrder) | [logistics.CreateSFOrderParams](../services/logistics/create_sf_order_gen.go) |
+| /logistics/customTemplateList | [Logistics.CustomTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.CustomTemplateList) | [logistics.CustomTemplateListParams](../services/logistics/custom_template_list_gen.go) |
+| /logistics/deliveryNotice | [Logistics.DeliveryNotice](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.DeliveryNotice) | [logistics.DeliveryNoticeParams](../services/logistics/delivery_notice_gen.go) |
+| /logistics/fetchBluetoothCmd | [Logistics.FetchBluetoothCmd](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.FetchBluetoothCmd) | [logistics.FetchBluetoothCmdParams](../services/logistics/fetch_bluetooth_cmd_gen.go) |
+| /logistics/getCustomTemplateList | [Logistics.GetCustomTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetCustomTemplateList) | [logistics.GetCustomTemplateListParams](../services/logistics/get_custom_template_list_gen.go) |
+| /logistics/getDesignTemplateList | [Logistics.GetDesignTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetDesignTemplateList) | [logistics.GetDesignTemplateListParams](../services/logistics/get_design_template_list_gen.go) |
+| /logistics/getOutRange | [Logistics.GetOutRange](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetOutRange) | [logistics.GetOutRangeParams](../services/logistics/get_out_range_gen.go) |
+| /logistics/getRecommendedAndDeliveryExpressByOrder | [Logistics.GetRecommendedAndDeliveryExpressByOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetRecommendedAndDeliveryExpressByOrder) | [logistics.GetRecommendedAndDeliveryExpressByOrderParams](../services/logistics/get_recommended_and_delivery_express_by_order_gen.go) |
+| /logistics/getShopKey | [Logistics.GetShopKey](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetShopKey) | [logistics.GetShopKeyParams](../services/logistics/get_shop_key_gen.go) |
+| /logistics/getUserDeliverServiceInfos | [Logistics.GetUserDeliverServiceInfos](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.GetUserDeliverServiceInfos) | [logistics.GetUserDeliverServiceInfosParams](../services/logistics/get_user_deliver_service_infos_gen.go) |
+| /logistics/listShopNetsite | [Logistics.ListShopNetsite](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.ListShopNetsite) | [logistics.ListShopNetsiteParams](../services/logistics/list_shop_netsite_gen.go) |
+| /logistics/merchant/confirmUpdateResult | [Logistics.MerchantConfirmUpdateResult](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.MerchantConfirmUpdateResult) | [logistics.MerchantConfirmUpdateResultParams](../services/logistics/merchant_confirm_update_result_gen.go) |
+| /logistics/merchant/updateCalendar | [Logistics.MerchantUpdateCalendar](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.MerchantUpdateCalendar) | [logistics.MerchantUpdateCalendarParams](../services/logistics/merchant_update_calendar_gen.go) |
+| /logistics/newCreateOrder | [Logistics.NewCreateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.NewCreateOrder) | [logistics.NewCreateOrderParams](../services/logistics/new_create_order_gen.go) |
+| /logistics/pushOnlineServiceConfig | [Logistics.PushOnlineServiceConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.PushOnlineServiceConfig) | [logistics.PushOnlineServiceConfigParams](../services/logistics/push_online_service_config_gen.go) |
+| /logistics/queryPackageRoute | [Logistics.QueryPackageRoute](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.QueryPackageRoute) | [logistics.QueryPackageRouteParams](../services/logistics/query_package_route_gen.go) |
+| /logistics/registerPackageRoute | [Logistics.RegisterPackageRoute](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.RegisterPackageRoute) | [logistics.RegisterPackageRouteParams](../services/logistics/register_package_route_gen.go) |
+| /logistics/templateList | [Logistics.TemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.TemplateList) | [logistics.TemplateListParams](../services/logistics/template_list_gen.go) |
+| /logistics/trackNoRouteDetail | [Logistics.TrackNoRouteDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.TrackNoRouteDetail) | [logistics.TrackNoRouteDetailParams](../services/logistics/track_no_route_detail_gen.go) |
+| /logistics/updateOrder | [Logistics.UpdateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.UpdateOrder) | [logistics.UpdateOrderParams](../services/logistics/update_order_gen.go) |
+| /logistics/waybillApply | [Logistics.WaybillApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/logistics#Service.WaybillApply) | [logistics.WaybillApplyParams](../services/logistics/waybill_apply_gen.go) |
 
 ## Material
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /material/batchUploadImageSync | [Material.BatchUploadImageSync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.BatchUploadImageSync) | [material.BatchUploadImageSyncParams](../material/api_gen.go) |
-| /material/batchUploadVideoAsync | [Material.BatchUploadVideoAsync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.BatchUploadVideoAsync) | [material.BatchUploadVideoAsyncParams](../material/api_gen.go) |
-| /material/createFolder | [Material.CreateFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.CreateFolder) | [material.CreateFolderParams](../material/api_gen.go) |
-| /material/deleteFolder | [Material.DeleteFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.DeleteFolder) | [material.DeleteFolderParams](../material/api_gen.go) |
-| /material/deleteMaterial | [Material.DeleteMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.DeleteMaterial) | [material.DeleteMaterialParams](../material/api_gen.go) |
-| /material/easyShuttle | [Material.EasyShuttle](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.EasyShuttle) | [material.EasyShuttleParams](../material/api_gen.go) |
-| /material/editFolder | [Material.EditFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.EditFolder) | [material.EditFolderParams](../material/api_gen.go) |
-| /material/editMaterial | [Material.EditMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.EditMaterial) | [material.EditMaterialParams](../material/api_gen.go) |
-| /material/getFolderInfo | [Material.GetFolderInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.GetFolderInfo) | [material.GetFolderInfoParams](../material/api_gen.go) |
-| /material/get_cap_info | [Material.GetCapInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.GetCapInfo) | [material.GetCapInfoParams](../material/api_gen.go) |
-| /material/mGetPlayInfo | [Material.MGetPlayInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.MGetPlayInfo) | [material.MGetPlayInfoParams](../material/api_gen.go) |
-| /material/moveFolderToRecycleBin | [Material.MoveFolderToRecycleBin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.MoveFolderToRecycleBin) | [material.MoveFolderToRecycleBinParams](../material/api_gen.go) |
-| /material/moveMaterialToRecycleBin | [Material.MoveMaterialToRecycleBin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.MoveMaterialToRecycleBin) | [material.MoveMaterialToRecycleBinParams](../material/api_gen.go) |
-| /material/queryMaterialDetail | [Material.QueryMaterialDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.QueryMaterialDetail) | [material.QueryMaterialDetailParams](../material/api_gen.go) |
-| /material/recoverFolder | [Material.RecoverFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.RecoverFolder) | [material.RecoverFolderParams](../material/api_gen.go) |
-| /material/recoverMaterial | [Material.RecoverMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.RecoverMaterial) | [material.RecoverMaterialParams](../material/api_gen.go) |
-| /material/searchFolder | [Material.SearchFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.SearchFolder) | [material.SearchFolderParams](../material/api_gen.go) |
-| /material/searchMaterial | [Material.SearchMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.SearchMaterial) | [material.SearchMaterialParams](../material/api_gen.go) |
-| /material/uploadImageSync | [Material.UploadImageSync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.UploadImageSync) | [material.UploadImageSyncParams](../material/api_gen.go) |
-| /material/uploadVideoAsync | [Material.UploadVideoAsync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/material#Service.UploadVideoAsync) | [material.UploadVideoAsyncParams](../material/api_gen.go) |
+| /material/batchUploadImageSync | [Material.BatchUploadImageSync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.BatchUploadImageSync) | [material.BatchUploadImageSyncParams](../services/material/batch_upload_image_sync_gen.go) |
+| /material/batchUploadVideoAsync | [Material.BatchUploadVideoAsync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.BatchUploadVideoAsync) | [material.BatchUploadVideoAsyncParams](../services/material/batch_upload_video_async_gen.go) |
+| /material/createFolder | [Material.CreateFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.CreateFolder) | [material.CreateFolderParams](../services/material/create_folder_gen.go) |
+| /material/deleteFolder | [Material.DeleteFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.DeleteFolder) | [material.DeleteFolderParams](../services/material/delete_folder_gen.go) |
+| /material/deleteMaterial | [Material.DeleteMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.DeleteMaterial) | [material.DeleteMaterialParams](../services/material/delete_material_gen.go) |
+| /material/easyShuttle | [Material.EasyShuttle](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.EasyShuttle) | [material.EasyShuttleParams](../services/material/easy_shuttle_gen.go) |
+| /material/editFolder | [Material.EditFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.EditFolder) | [material.EditFolderParams](../services/material/edit_folder_gen.go) |
+| /material/editMaterial | [Material.EditMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.EditMaterial) | [material.EditMaterialParams](../services/material/edit_material_gen.go) |
+| /material/getFolderInfo | [Material.GetFolderInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.GetFolderInfo) | [material.GetFolderInfoParams](../services/material/get_folder_info_gen.go) |
+| /material/get_cap_info | [Material.GetCapInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.GetCapInfo) | [material.GetCapInfoParams](../services/material/get_cap_info_gen.go) |
+| /material/mGetPlayInfo | [Material.MGetPlayInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.MGetPlayInfo) | [material.MGetPlayInfoParams](../services/material/m_get_play_info_gen.go) |
+| /material/moveFolderToRecycleBin | [Material.MoveFolderToRecycleBin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.MoveFolderToRecycleBin) | [material.MoveFolderToRecycleBinParams](../services/material/move_folder_to_recycle_bin_gen.go) |
+| /material/moveMaterialToRecycleBin | [Material.MoveMaterialToRecycleBin](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.MoveMaterialToRecycleBin) | [material.MoveMaterialToRecycleBinParams](../services/material/move_material_to_recycle_bin_gen.go) |
+| /material/queryMaterialDetail | [Material.QueryMaterialDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.QueryMaterialDetail) | [material.QueryMaterialDetailParams](../services/material/query_material_detail_gen.go) |
+| /material/recoverFolder | [Material.RecoverFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.RecoverFolder) | [material.RecoverFolderParams](../services/material/recover_folder_gen.go) |
+| /material/recoverMaterial | [Material.RecoverMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.RecoverMaterial) | [material.RecoverMaterialParams](../services/material/recover_material_gen.go) |
+| /material/searchFolder | [Material.SearchFolder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.SearchFolder) | [material.SearchFolderParams](../services/material/search_folder_gen.go) |
+| /material/searchMaterial | [Material.SearchMaterial](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.SearchMaterial) | [material.SearchMaterialParams](../services/material/search_material_gen.go) |
+| /material/uploadImageSync | [Material.UploadImageSync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.UploadImageSync) | [material.UploadImageSyncParams](../services/material/upload_image_sync_gen.go) |
+| /material/uploadVideoAsync | [Material.UploadVideoAsync](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/material#Service.UploadVideoAsync) | [material.UploadVideoAsyncParams](../services/material/upload_video_async_gen.go) |
 
 ## Member
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /member/getOutboundId | [Member.GetOutboundID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/member#Service.GetOutboundID) | [member.GetOutboundIDParams](../member/api_gen.go) |
+| /member/getOutboundId | [Member.GetOutboundID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/member#Service.GetOutboundID) | [member.GetOutboundIDParams](../services/member/get_outbound_id_gen.go) |
 
 ## Open
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /open/binaryupload | [Open.Binaryupload](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/open#Service.Binaryupload) | [open.BinaryuploadParams](../open/api_gen.go) |
-| /open/getAuthInfo | [Open.GetAuthInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/open#Service.GetAuthInfo) | [open.GetAuthInfoParams](../open/api_gen.go) |
-| /open/materialToken | [Open.MaterialToken](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/open#Service.MaterialToken) | [open.MaterialTokenParams](../open/api_gen.go) |
-| /open/openId/replace | [Open.OpenIDReplace](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/open#Service.OpenIDReplace) | [open.OpenIDReplaceParams](../open/api_gen.go) |
-| /open/submitRejectionReason | [Open.SubmitRejectionReason](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/open#Service.SubmitRejectionReason) | [open.SubmitRejectionReasonParams](../open/api_gen.go) |
+| /open/binaryupload | [Open.Binaryupload](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/open#Service.Binaryupload) | [open.BinaryuploadParams](../services/open/binaryupload_gen.go) |
+| /open/getAuthInfo | [Open.GetAuthInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/open#Service.GetAuthInfo) | [open.GetAuthInfoParams](../services/open/get_auth_info_gen.go) |
+| /open/materialToken | [Open.MaterialToken](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/open#Service.MaterialToken) | [open.MaterialTokenParams](../services/open/material_token_gen.go) |
+| /open/openId/replace | [Open.OpenIDReplace](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/open#Service.OpenIDReplace) | [open.OpenIDReplaceParams](../services/open/open_id_replace_gen.go) |
+| /open/submitRejectionReason | [Open.SubmitRejectionReason](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/open#Service.SubmitRejectionReason) | [open.SubmitRejectionReasonParams](../services/open/submit_rejection_reason_gen.go) |
 
 ## OpenCloud
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /openCloud/v1/imageVersion/create | [OpenCloud.V1ImageVersionCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/opencloud#Service.V1ImageVersionCreate) | [opencloud.V1ImageVersionCreateParams](../opencloud/api_gen.go) |
+| /openCloud/v1/imageVersion/create | [OpenCloud.V1ImageVersionCreate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/opencloud#Service.V1ImageVersionCreate) | [opencloud.V1ImageVersionCreateParams](../services/opencloud/v1_image_version_create_gen.go) |
 
 ## Order
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /order/AddressAppliedSwitch | [Order.AddressAppliedSwitch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddressAppliedSwitch) | [order.AddressAppliedSwitchParams](../order/api_gen.go) |
-| /order/BatchSearchIndex | [Order.BatchSearchIndex](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.BatchSearchIndex) | [order.BatchSearchIndexParams](../order/api_gen.go) |
-| /order/PackageProcessFail | [Order.PackageProcessFail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.PackageProcessFail) | [order.PackageProcessFailParams](../order/api_gen.go) |
-| /order/PackageProcessSuccess | [Order.PackageProcessSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.PackageProcessSuccess) | [order.PackageProcessSuccessParams](../order/api_gen.go) |
-| /order/addOrderRemark | [Order.AddOrderRemark](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddOrderRemark) | [order.AddOrderRemarkParams](../order/api_gen.go) |
-| /order/addSerialNumber | [Order.AddSerialNumber](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddSerialNumber) | [order.AddSerialNumberParams](../order/api_gen.go) |
-| /order/addresSwitchConfig | [Order.AddresSwitchConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddresSwitchConfig) | [order.AddresSwitchConfigParams](../order/api_gen.go) |
-| /order/addressConfirm | [Order.AddressConfirm](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddressConfirm) | [order.AddressConfirmParams](../order/api_gen.go) |
-| /order/addressModify | [Order.AddressModify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.AddressModify) | [order.AddressModifyParams](../order/api_gen.go) |
-| /order/batchBindSerialNumber | [Order.BatchBindSerialNumber](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.BatchBindSerialNumber) | [order.BatchBindSerialNumberParams](../order/api_gen.go) |
-| /order/batchDecrypt | [Order.BatchDecrypt](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.BatchDecrypt) | [order.BatchDecryptParams](../order/api_gen.go) |
-| /order/batchEncrypt | [Order.BatchEncrypt](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.BatchEncrypt) | [order.BatchEncryptParams](../order/api_gen.go) |
-| /order/batchSensitive | [Order.BatchSensitive](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.BatchSensitive) | [order.BatchSensitiveParams](../order/api_gen.go) |
-| /order/checkPreDelivery | [Order.CheckPreDelivery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.CheckPreDelivery) | [order.CheckPreDeliveryParams](../order/api_gen.go) |
-| /order/deliverTimeChangeConfirm | [Order.DeliverTimeChangeConfirm](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DeliverTimeChangeConfirm) | [order.DeliverTimeChangeConfirmParams](../order/api_gen.go) |
-| /order/deliverTimeChangeTaskInfo | [Order.DeliverTimeChangeTaskInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DeliverTimeChangeTaskInfo) | [order.DeliverTimeChangeTaskInfoParams](../order/api_gen.go) |
-| /order/downloadSettleItemToShop | [Order.DownloadSettleItemToShop](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DownloadSettleItemToShop) | [order.DownloadSettleItemToShopParams](../order/api_gen.go) |
-| /order/downloadShopAccountItem | [Order.DownloadShopAccountItem](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DownloadShopAccountItem) | [order.DownloadShopAccountItemParams](../order/api_gen.go) |
-| /order/downloadShopAccountItemFile | [Order.DownloadShopAccountItemFile](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DownloadShopAccountItemFile) | [order.DownloadShopAccountItemFileParams](../order/api_gen.go) |
-| /order/downloadToShop | [Order.DownloadToShop](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.DownloadToShop) | [order.DownloadToShopParams](../order/api_gen.go) |
-| /order/getCrossBorderFulfillInfo | [Order.GetCrossBorderFulfillInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetCrossBorderFulfillInfo) | [order.GetCrossBorderFulfillInfoParams](../order/api_gen.go) |
-| /order/getMCToken | [Order.GetMCToken](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetMCToken) | [order.GetMCTokenParams](../order/api_gen.go) |
-| /order/getSearchIndex | [Order.GetSearchIndex](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetSearchIndex) | [order.GetSearchIndexParams](../order/api_gen.go) |
-| /order/getServiceList | [Order.GetServiceList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetServiceList) | [order.GetServiceListParams](../order/api_gen.go) |
-| /order/getSettleBillDetail | [Order.GetSettleBillDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetSettleBillDetail) | [order.GetSettleBillDetailParams](../order/api_gen.go) |
-| /order/getSettleBillDetailV2 | [Order.GetSettleBillDetailV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetSettleBillDetailV2) | [order.GetSettleBillDetailV2Params](../order/api_gen.go) |
-| /order/getSettleBillDetailV3 | [Order.GetSettleBillDetailV3](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetSettleBillDetailV3) | [order.GetSettleBillDetailV3Params](../order/api_gen.go) |
-| /order/getShopAccountItem | [Order.GetShopAccountItem](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetShopAccountItem) | [order.GetShopAccountItemParams](../order/api_gen.go) |
-| /order/getShopAccountItemFile | [Order.GetShopAccountItemFile](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.GetShopAccountItemFile) | [order.GetShopAccountItemFileParams](../order/api_gen.go) |
-| /order/insurance | [Order.Insurance](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Insurance) | [order.InsuranceParams](../order/api_gen.go) |
-| /order/logisticsAdd | [Order.LogisticsAdd](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsAdd) | [order.LogisticsAddParams](../order/api_gen.go) |
-| /order/logisticsAddMultiPack | [Order.LogisticsAddMultiPack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsAddMultiPack) | [order.LogisticsAddMultiPackParams](../order/api_gen.go) |
-| /order/logisticsAddSinglePack | [Order.LogisticsAddSinglePack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsAddSinglePack) | [order.LogisticsAddSinglePackParams](../order/api_gen.go) |
-| /order/logisticsCompanyList | [Order.LogisticsCompanyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsCompanyList) | [order.LogisticsCompanyListParams](../order/api_gen.go) |
-| /order/logisticsEdit | [Order.LogisticsEdit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsEdit) | [order.LogisticsEditParams](../order/api_gen.go) |
-| /order/logisticsEditByPack | [Order.LogisticsEditByPack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.LogisticsEditByPack) | [order.LogisticsEditByPackParams](../order/api_gen.go) |
-| /order/merge | [Order.Merge](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Merge) | [order.MergeParams](../order/api_gen.go) |
-| /order/mergeV2 | [Order.MergeV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.MergeV2) | [order.MergeV2Params](../order/api_gen.go) |
-| /order/ordeReportList | [Order.OrdeReportList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.OrdeReportList) | [order.OrdeReportListParams](../order/api_gen.go) |
-| /order/orderCancel | [Order.Cancel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Cancel) | [order.CancelParams](../order/api_gen.go) |
-| /order/orderDetail | [Order.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Detail) | [order.DetailParams](../order/api_gen.go) |
-| /order/policy | [Order.Policy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Policy) | [order.PolicyParams](../order/api_gen.go) |
-| /order/queryLogisticsCompanyList | [Order.QueryLogisticsCompanyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.QueryLogisticsCompanyList) | [order.QueryLogisticsCompanyListParams](../order/api_gen.go) |
-| /order/queryOrderLogistics | [Order.QueryOrderLogistics](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.QueryOrderLogistics) | [order.QueryOrderLogisticsParams](../order/api_gen.go) |
-| /order/queryOrderPackageInfo | [Order.QueryOrderPackageInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.QueryOrderPackageInfo) | [order.QueryOrderPackageInfoParams](../order/api_gen.go) |
-| /order/replyService | [Order.ReplyService](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.ReplyService) | [order.ReplyServiceParams](../order/api_gen.go) |
-| /order/reportPreDeliveryOrder | [Order.ReportPreDeliveryOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.ReportPreDeliveryOrder) | [order.ReportPreDeliveryOrderParams](../order/api_gen.go) |
-| /order/review | [Order.Review](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Review) | [order.ReviewParams](../order/api_gen.go) |
-| /order/searchByReceiver | [Order.SearchByReceiver](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.SearchByReceiver) | [order.SearchByReceiverParams](../order/api_gen.go) |
-| /order/searchList | [Order.SearchList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.SearchList) | [order.SearchListParams](../order/api_gen.go) |
-| /order/serviceDetail | [Order.ServiceDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.ServiceDetail) | [order.ServiceDetailParams](../order/api_gen.go) |
-| /order/updateOrderAmount | [Order.UpdateOrderAmount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.UpdateOrderAmount) | [order.UpdateOrderAmountParams](../order/api_gen.go) |
-| /order/updatePostAmount | [Order.UpdatePostAmount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.UpdatePostAmount) | [order.UpdatePostAmountParams](../order/api_gen.go) |
-| /order/uploadextrapackage | [Order.Uploadextrapackage](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/order#Service.Uploadextrapackage) | [order.UploadextrapackageParams](../order/api_gen.go) |
+| /order/AddressAppliedSwitch | [Order.AddressAppliedSwitch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddressAppliedSwitch) | [order.AddressAppliedSwitchParams](../services/order/address_applied_switch_gen.go) |
+| /order/BatchSearchIndex | [Order.BatchSearchIndex](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.BatchSearchIndex) | [order.BatchSearchIndexParams](../services/order/batch_search_index_gen.go) |
+| /order/PackageProcessFail | [Order.PackageProcessFail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.PackageProcessFail) | [order.PackageProcessFailParams](../services/order/package_process_fail_gen.go) |
+| /order/PackageProcessSuccess | [Order.PackageProcessSuccess](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.PackageProcessSuccess) | [order.PackageProcessSuccessParams](../services/order/package_process_success_gen.go) |
+| /order/addOrderRemark | [Order.AddOrderRemark](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddOrderRemark) | [order.AddOrderRemarkParams](../services/order/add_order_remark_gen.go) |
+| /order/addSerialNumber | [Order.AddSerialNumber](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddSerialNumber) | [order.AddSerialNumberParams](../services/order/add_serial_number_gen.go) |
+| /order/addresSwitchConfig | [Order.AddresSwitchConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddresSwitchConfig) | [order.AddresSwitchConfigParams](../services/order/addres_switch_config_gen.go) |
+| /order/addressConfirm | [Order.AddressConfirm](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddressConfirm) | [order.AddressConfirmParams](../services/order/address_confirm_gen.go) |
+| /order/addressModify | [Order.AddressModify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.AddressModify) | [order.AddressModifyParams](../services/order/address_modify_gen.go) |
+| /order/batchBindSerialNumber | [Order.BatchBindSerialNumber](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.BatchBindSerialNumber) | [order.BatchBindSerialNumberParams](../services/order/batch_bind_serial_number_gen.go) |
+| /order/batchDecrypt | [Order.BatchDecrypt](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.BatchDecrypt) | [order.BatchDecryptParams](../services/order/batch_decrypt_gen.go) |
+| /order/batchEncrypt | [Order.BatchEncrypt](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.BatchEncrypt) | [order.BatchEncryptParams](../services/order/batch_encrypt_gen.go) |
+| /order/batchSensitive | [Order.BatchSensitive](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.BatchSensitive) | [order.BatchSensitiveParams](../services/order/batch_sensitive_gen.go) |
+| /order/checkPreDelivery | [Order.CheckPreDelivery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.CheckPreDelivery) | [order.CheckPreDeliveryParams](../services/order/check_pre_delivery_gen.go) |
+| /order/deliverTimeChangeConfirm | [Order.DeliverTimeChangeConfirm](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DeliverTimeChangeConfirm) | [order.DeliverTimeChangeConfirmParams](../services/order/deliver_time_change_confirm_gen.go) |
+| /order/deliverTimeChangeTaskInfo | [Order.DeliverTimeChangeTaskInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DeliverTimeChangeTaskInfo) | [order.DeliverTimeChangeTaskInfoParams](../services/order/deliver_time_change_task_info_gen.go) |
+| /order/downloadSettleItemToShop | [Order.DownloadSettleItemToShop](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DownloadSettleItemToShop) | [order.DownloadSettleItemToShopParams](../services/order/download_settle_item_to_shop_gen.go) |
+| /order/downloadShopAccountItem | [Order.DownloadShopAccountItem](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DownloadShopAccountItem) | [order.DownloadShopAccountItemParams](../services/order/download_shop_account_item_gen.go) |
+| /order/downloadShopAccountItemFile | [Order.DownloadShopAccountItemFile](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DownloadShopAccountItemFile) | [order.DownloadShopAccountItemFileParams](../services/order/download_shop_account_item_file_gen.go) |
+| /order/downloadToShop | [Order.DownloadToShop](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.DownloadToShop) | [order.DownloadToShopParams](../services/order/download_to_shop_gen.go) |
+| /order/getCrossBorderFulfillInfo | [Order.GetCrossBorderFulfillInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetCrossBorderFulfillInfo) | [order.GetCrossBorderFulfillInfoParams](../services/order/get_cross_border_fulfill_info_gen.go) |
+| /order/getMCToken | [Order.GetMCToken](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetMCToken) | [order.GetMCTokenParams](../services/order/get_mc_token_gen.go) |
+| /order/getSearchIndex | [Order.GetSearchIndex](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetSearchIndex) | [order.GetSearchIndexParams](../services/order/get_search_index_gen.go) |
+| /order/getServiceList | [Order.GetServiceList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetServiceList) | [order.GetServiceListParams](../services/order/get_service_list_gen.go) |
+| /order/getSettleBillDetail | [Order.GetSettleBillDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetSettleBillDetail) | [order.GetSettleBillDetailParams](../services/order/get_settle_bill_detail_gen.go) |
+| /order/getSettleBillDetailV2 | [Order.GetSettleBillDetailV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetSettleBillDetailV2) | [order.GetSettleBillDetailV2Params](../services/order/get_settle_bill_detail_v2_gen.go) |
+| /order/getSettleBillDetailV3 | [Order.GetSettleBillDetailV3](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetSettleBillDetailV3) | [order.GetSettleBillDetailV3Params](../services/order/get_settle_bill_detail_v3_gen.go) |
+| /order/getShopAccountItem | [Order.GetShopAccountItem](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetShopAccountItem) | [order.GetShopAccountItemParams](../services/order/get_shop_account_item_gen.go) |
+| /order/getShopAccountItemFile | [Order.GetShopAccountItemFile](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.GetShopAccountItemFile) | [order.GetShopAccountItemFileParams](../services/order/get_shop_account_item_file_gen.go) |
+| /order/insurance | [Order.Insurance](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Insurance) | [order.InsuranceParams](../services/order/insurance_gen.go) |
+| /order/logisticsAdd | [Order.LogisticsAdd](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsAdd) | [order.LogisticsAddParams](../services/order/logistics_add_gen.go) |
+| /order/logisticsAddMultiPack | [Order.LogisticsAddMultiPack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsAddMultiPack) | [order.LogisticsAddMultiPackParams](../services/order/logistics_add_multi_pack_gen.go) |
+| /order/logisticsAddSinglePack | [Order.LogisticsAddSinglePack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsAddSinglePack) | [order.LogisticsAddSinglePackParams](../services/order/logistics_add_single_pack_gen.go) |
+| /order/logisticsCompanyList | [Order.LogisticsCompanyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsCompanyList) | [order.LogisticsCompanyListParams](../services/order/logistics_company_list_gen.go) |
+| /order/logisticsEdit | [Order.LogisticsEdit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsEdit) | [order.LogisticsEditParams](../services/order/logistics_edit_gen.go) |
+| /order/logisticsEditByPack | [Order.LogisticsEditByPack](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.LogisticsEditByPack) | [order.LogisticsEditByPackParams](../services/order/logistics_edit_by_pack_gen.go) |
+| /order/merge | [Order.Merge](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Merge) | [order.MergeParams](../services/order/merge_gen.go) |
+| /order/mergeV2 | [Order.MergeV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.MergeV2) | [order.MergeV2Params](../services/order/merge_v2_gen.go) |
+| /order/ordeReportList | [Order.OrdeReportList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.OrdeReportList) | [order.OrdeReportListParams](../services/order/orde_report_list_gen.go) |
+| /order/orderCancel | [Order.Cancel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Cancel) | [order.CancelParams](../services/order/cancel_gen.go) |
+| /order/orderDetail | [Order.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Detail) | [order.DetailParams](../services/order/detail_gen.go) |
+| /order/policy | [Order.Policy](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Policy) | [order.PolicyParams](../services/order/policy_gen.go) |
+| /order/queryLogisticsCompanyList | [Order.QueryLogisticsCompanyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.QueryLogisticsCompanyList) | [order.QueryLogisticsCompanyListParams](../services/order/query_logistics_company_list_gen.go) |
+| /order/queryOrderLogistics | [Order.QueryOrderLogistics](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.QueryOrderLogistics) | [order.QueryOrderLogisticsParams](../services/order/query_order_logistics_gen.go) |
+| /order/queryOrderPackageInfo | [Order.QueryOrderPackageInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.QueryOrderPackageInfo) | [order.QueryOrderPackageInfoParams](../services/order/query_order_package_info_gen.go) |
+| /order/replyService | [Order.ReplyService](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.ReplyService) | [order.ReplyServiceParams](../services/order/reply_service_gen.go) |
+| /order/reportPreDeliveryOrder | [Order.ReportPreDeliveryOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.ReportPreDeliveryOrder) | [order.ReportPreDeliveryOrderParams](../services/order/report_pre_delivery_order_gen.go) |
+| /order/review | [Order.Review](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Review) | [order.ReviewParams](../services/order/review_gen.go) |
+| /order/searchByReceiver | [Order.SearchByReceiver](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.SearchByReceiver) | [order.SearchByReceiverParams](../services/order/search_by_receiver_gen.go) |
+| /order/searchList | [Order.SearchList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.SearchList) | [order.SearchListParams](../services/order/search_list_gen.go) |
+| /order/serviceDetail | [Order.ServiceDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.ServiceDetail) | [order.ServiceDetailParams](../services/order/service_detail_gen.go) |
+| /order/updateOrderAmount | [Order.UpdateOrderAmount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.UpdateOrderAmount) | [order.UpdateOrderAmountParams](../services/order/update_order_amount_gen.go) |
+| /order/updatePostAmount | [Order.UpdatePostAmount](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.UpdatePostAmount) | [order.UpdatePostAmountParams](../services/order/update_post_amount_gen.go) |
+| /order/uploadextrapackage | [Order.Uploadextrapackage](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/order#Service.Uploadextrapackage) | [order.UploadextrapackageParams](../services/order/uploadextrapackage_gen.go) |
 
 ## Product
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /product/CategoryDimList | [Product.CategoryDimList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.CategoryDimList) | [product.CategoryDimListParams](../product/api_gen.go) |
-| /product/GetRecommendCategory | [Product.GetRecommendCategory](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetRecommendCategory) | [product.GetRecommendCategoryParams](../product/api_gen.go) |
-| /product/addCbProduct | [Product.AddCbProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AddCbProduct) | [product.AddCbProductParams](../product/api_gen.go) |
-| /product/addChannelProduct | [Product.AddChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AddChannelProduct) | [product.AddChannelProductParams](../product/api_gen.go) |
-| /product/addSchema | [Product.AddSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AddSchema) | [product.AddSchemaParams](../product/api_gen.go) |
-| /product/addV2 | [Product.AddV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AddV2) | [product.AddV2Params](../product/api_gen.go) |
-| /product/applyMainPicVideo | [Product.ApplyMainPicVideo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ApplyMainPicVideo) | [product.ApplyMainPicVideoParams](../product/api_gen.go) |
-| /product/auditAutoRectifyGrant | [Product.AuditAutoRectifyGrant](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AuditAutoRectifyGrant) | [product.AuditAutoRectifyGrantParams](../product/api_gen.go) |
-| /product/auditList | [Product.AuditList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.AuditList) | [product.AuditListParams](../product/api_gen.go) |
-| /product/batchCreatePrettifyPic | [Product.BatchCreatePrettifyPic](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.BatchCreatePrettifyPic) | [product.BatchCreatePrettifyPicParams](../product/api_gen.go) |
-| /product/batchGetChannelCategoryMapping | [Product.BatchGetChannelCategoryMapping](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.BatchGetChannelCategoryMapping) | [product.BatchGetChannelCategoryMappingParams](../product/api_gen.go) |
-| /product/batchGetProductLocks | [Product.BatchGetProductLocks](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.BatchGetProductLocks) | [product.BatchGetProductLocksParams](../product/api_gen.go) |
-| /product/batchOfflineProducts | [Product.BatchOfflineProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.BatchOfflineProducts) | [product.BatchOfflineProductsParams](../product/api_gen.go) |
-| /product/calDelayShipTimeForOpen | [Product.CalDelayShipTimeForOpen](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.CalDelayShipTimeForOpen) | [product.CalDelayShipTimeForOpenParams](../product/api_gen.go) |
-| /product/cancelAudit | [Product.CancelAudit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.CancelAudit) | [product.CancelAuditParams](../product/api_gen.go) |
-| /product/consistencyPrecheck | [Product.ConsistencyPrecheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ConsistencyPrecheck) | [product.ConsistencyPrecheckParams](../product/api_gen.go) |
-| /product/createComponentTemplateV2 | [Product.CreateComponentTemplateV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.CreateComponentTemplateV2) | [product.CreateComponentTemplateV2Params](../product/api_gen.go) |
-| /product/datchDelComponentTemplate | [Product.DatchDelComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.DatchDelComponentTemplate) | [product.DatchDelComponentTemplateParams](../product/api_gen.go) |
-| /product/del | [Product.Del](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.Del) | [product.DelParams](../product/api_gen.go) |
-| /product/delProductMainPicVideo | [Product.DelProductMainPicVideo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.DelProductMainPicVideo) | [product.DelProductMainPicVideoParams](../product/api_gen.go) |
-| /product/deleteGiftSuitDetailTemplate | [Product.DeleteGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.DeleteGiftSuitDetailTemplate) | [product.DeleteGiftSuitDetailTemplateParams](../product/api_gen.go) |
-| /product/detail | [Product.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.Detail) | [product.DetailParams](../product/api_gen.go) |
-| /product/diagnoseCheck | [Product.DiagnoseCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.DiagnoseCheck) | [product.DiagnoseCheckParams](../product/api_gen.go) |
-| /product/editBuyerLimit | [Product.EditBuyerLimit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.EditBuyerLimit) | [product.EditBuyerLimitParams](../product/api_gen.go) |
-| /product/editCbProduct | [Product.EditCbProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.EditCbProduct) | [product.EditCbProductParams](../product/api_gen.go) |
-| /product/editComponentTemplate | [Product.EditComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.EditComponentTemplate) | [product.EditComponentTemplateParams](../product/api_gen.go) |
-| /product/editSchema | [Product.EditSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.EditSchema) | [product.EditSchemaParams](../product/api_gen.go) |
-| /product/editV2 | [Product.EditV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.EditV2) | [product.EditV2Params](../product/api_gen.go) |
-| /product/getCascadeValue | [Product.GetCascadeValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetCascadeValue) | [product.GetCascadeValueParams](../product/api_gen.go) |
-| /product/getCatePropertyV2 | [Product.GetCatePropertyV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetCatePropertyV2) | [product.GetCatePropertyV2Params](../product/api_gen.go) |
-| /product/getCategoryPropertyValue | [Product.GetCategoryPropertyValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetCategoryPropertyValue) | [product.GetCategoryPropertyValueParams](../product/api_gen.go) |
-| /product/getComponentTemplate | [Product.GetComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetComponentTemplate) | [product.GetComponentTemplateParams](../product/api_gen.go) |
-| /product/getGiftSuitDetailTemplate | [Product.GetGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetGiftSuitDetailTemplate) | [product.GetGiftSuitDetailTemplateParams](../product/api_gen.go) |
-| /product/getProductShopRule | [Product.GetProductShopRule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetProductShopRule) | [product.GetProductShopRuleParams](../product/api_gen.go) |
-| /product/getProductUpdateRule | [Product.GetProductUpdateRule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetProductUpdateRule) | [product.GetProductUpdateRuleParams](../product/api_gen.go) |
-| /product/getPublishProductLimit | [Product.GetPublishProductLimit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetPublishProductLimit) | [product.GetPublishProductLimitParams](../product/api_gen.go) |
-| /product/getRecommendName | [Product.GetRecommendName](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetRecommendName) | [product.GetRecommendNameParams](../product/api_gen.go) |
-| /product/getSchema | [Product.GetSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.GetSchema) | [product.GetSchemaParams](../product/api_gen.go) |
-| /product/isCategoryMigrateObj | [Product.IsCategoryMigrateObj](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.IsCategoryMigrateObj) | [product.IsCategoryMigrateObjParams](../product/api_gen.go) |
-| /product/isv/createProductFromSupplyPlatform | [Product.ISVCreateProductFromSupplyPlatform](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ISVCreateProductFromSupplyPlatform) | [product.ISVCreateProductFromSupplyPlatformParams](../product/api_gen.go) |
-| /product/isv/saveGoodsSupplyStatus | [Product.ISVSaveGoodsSupplyStatus](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ISVSaveGoodsSupplyStatus) | [product.ISVSaveGoodsSupplyStatusParams](../product/api_gen.go) |
-| /product/isv/scanClue | [Product.ISVScanClue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ISVScanClue) | [product.ISVScanClueParams](../product/api_gen.go) |
-| /product/launchProduct | [Product.LaunchProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.LaunchProduct) | [product.LaunchProductParams](../product/api_gen.go) |
-| /product/listChannelProduct | [Product.ListChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ListChannelProduct) | [product.ListChannelProductParams](../product/api_gen.go) |
-| /product/listGiftSuitDetailTemplate | [Product.ListGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ListGiftSuitDetailTemplate) | [product.ListGiftSuitDetailTemplateParams](../product/api_gen.go) |
-| /product/listV2 | [Product.ListV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.ListV2) | [product.ListV2Params](../product/api_gen.go) |
-| /product/offlineChannelProduct | [Product.OfflineChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.OfflineChannelProduct) | [product.OfflineChannelProductParams](../product/api_gen.go) |
-| /product/onlineChannelProduct | [Product.OnlineChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.OnlineChannelProduct) | [product.OnlineChannelProductParams](../product/api_gen.go) |
-| /product/openAutoSizeTemplateOptimize | [Product.OpenAutoSizeTemplateOptimize](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.OpenAutoSizeTemplateOptimize) | [product.OpenAutoSizeTemplateOptimizeParams](../product/api_gen.go) |
-| /product/openPropAutoOptimize | [Product.OpenPropAutoOptimize](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.OpenPropAutoOptimize) | [product.OpenPropAutoOptimizeParams](../product/api_gen.go) |
-| /product/previewChannelProduct | [Product.PreviewChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.PreviewChannelProduct) | [product.PreviewChannelProductParams](../product/api_gen.go) |
-| /product/publishPreCheck | [Product.PublishPreCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.PublishPreCheck) | [product.PublishPreCheckParams](../product/api_gen.go) |
-| /product/qualificationConfig | [Product.QualificationConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QualificationConfig) | [product.QualificationConfigParams](../product/api_gen.go) |
-| /product/qualityDetail | [Product.QualityDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QualityDetail) | [product.QualityDetailParams](../product/api_gen.go) |
-| /product/qualityList | [Product.QualityList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QualityList) | [product.QualityListParams](../product/api_gen.go) |
-| /product/qualityTask | [Product.QualityTask](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QualityTask) | [product.QualityTaskParams](../product/api_gen.go) |
-| /product/queryAutoSizeTemplateOptimizeConfig | [Product.QueryAutoSizeTemplateOptimizeConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QueryAutoSizeTemplateOptimizeConfig) | [product.QueryAutoSizeTemplateOptimizeConfigParams](../product/api_gen.go) |
-| /product/queryPropAutoOptimizeConfig | [Product.QueryPropAutoOptimizeConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.QueryPropAutoOptimizeConfig) | [product.QueryPropAutoOptimizeConfigParams](../product/api_gen.go) |
-| /product/recommendProperties | [Product.RecommendProperties](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.RecommendProperties) | [product.RecommendPropertiesParams](../product/api_gen.go) |
-| /product/removeChannelProduct | [Product.RemoveChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.RemoveChannelProduct) | [product.RemoveChannelProductParams](../product/api_gen.go) |
-| /product/salesInherit/permission | [Product.SalesInheritPermission](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SalesInheritPermission) | [product.SalesInheritPermissionParams](../product/api_gen.go) |
-| /product/salesInherit/submit | [Product.SalesInheritSubmit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SalesInheritSubmit) | [product.SalesInheritSubmitParams](../product/api_gen.go) |
-| /product/salesInherit/submitList | [Product.SalesInheritSubmitList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SalesInheritSubmitList) | [product.SalesInheritSubmitListParams](../product/api_gen.go) |
-| /product/saveGiftSuitDetailTemplate | [Product.SaveGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SaveGiftSuitDetailTemplate) | [product.SaveGiftSuitDetailTemplateParams](../product/api_gen.go) |
-| /product/setOffline | [Product.SetOffline](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SetOffline) | [product.SetOfflineParams](../product/api_gen.go) |
-| /product/setOnline | [Product.SetOnline](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.SetOnline) | [product.SetOnlineParams](../product/api_gen.go) |
-| /product/updateChannelProduct | [Product.UpdateChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/product#Service.UpdateChannelProduct) | [product.UpdateChannelProductParams](../product/api_gen.go) |
+| /product/CategoryDimList | [Product.CategoryDimList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.CategoryDimList) | [product.CategoryDimListParams](../services/product/category_dim_list_gen.go) |
+| /product/GetRecommendCategory | [Product.GetRecommendCategory](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetRecommendCategory) | [product.GetRecommendCategoryParams](../services/product/get_recommend_category_gen.go) |
+| /product/addCbProduct | [Product.AddCbProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AddCbProduct) | [product.AddCbProductParams](../services/product/add_cb_product_gen.go) |
+| /product/addChannelProduct | [Product.AddChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AddChannelProduct) | [product.AddChannelProductParams](../services/product/add_channel_product_gen.go) |
+| /product/addSchema | [Product.AddSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AddSchema) | [product.AddSchemaParams](../services/product/add_schema_gen.go) |
+| /product/addV2 | [Product.AddV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AddV2) | [product.AddV2Params](../services/product/add_v2_gen.go) |
+| /product/applyMainPicVideo | [Product.ApplyMainPicVideo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ApplyMainPicVideo) | [product.ApplyMainPicVideoParams](../services/product/apply_main_pic_video_gen.go) |
+| /product/auditAutoRectifyGrant | [Product.AuditAutoRectifyGrant](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AuditAutoRectifyGrant) | [product.AuditAutoRectifyGrantParams](../services/product/audit_auto_rectify_grant_gen.go) |
+| /product/auditList | [Product.AuditList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.AuditList) | [product.AuditListParams](../services/product/audit_list_gen.go) |
+| /product/batchCreatePrettifyPic | [Product.BatchCreatePrettifyPic](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.BatchCreatePrettifyPic) | [product.BatchCreatePrettifyPicParams](../services/product/batch_create_prettify_pic_gen.go) |
+| /product/batchGetChannelCategoryMapping | [Product.BatchGetChannelCategoryMapping](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.BatchGetChannelCategoryMapping) | [product.BatchGetChannelCategoryMappingParams](../services/product/batch_get_channel_category_mapping_gen.go) |
+| /product/batchGetProductLocks | [Product.BatchGetProductLocks](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.BatchGetProductLocks) | [product.BatchGetProductLocksParams](../services/product/batch_get_product_locks_gen.go) |
+| /product/batchOfflineProducts | [Product.BatchOfflineProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.BatchOfflineProducts) | [product.BatchOfflineProductsParams](../services/product/batch_offline_products_gen.go) |
+| /product/calDelayShipTimeForOpen | [Product.CalDelayShipTimeForOpen](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.CalDelayShipTimeForOpen) | [product.CalDelayShipTimeForOpenParams](../services/product/cal_delay_ship_time_for_open_gen.go) |
+| /product/cancelAudit | [Product.CancelAudit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.CancelAudit) | [product.CancelAuditParams](../services/product/cancel_audit_gen.go) |
+| /product/consistencyPrecheck | [Product.ConsistencyPrecheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ConsistencyPrecheck) | [product.ConsistencyPrecheckParams](../services/product/consistency_precheck_gen.go) |
+| /product/createComponentTemplateV2 | [Product.CreateComponentTemplateV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.CreateComponentTemplateV2) | [product.CreateComponentTemplateV2Params](../services/product/create_component_template_v2_gen.go) |
+| /product/datchDelComponentTemplate | [Product.DatchDelComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.DatchDelComponentTemplate) | [product.DatchDelComponentTemplateParams](../services/product/datch_del_component_template_gen.go) |
+| /product/del | [Product.Del](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.Del) | [product.DelParams](../services/product/del_gen.go) |
+| /product/delProductMainPicVideo | [Product.DelProductMainPicVideo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.DelProductMainPicVideo) | [product.DelProductMainPicVideoParams](../services/product/del_product_main_pic_video_gen.go) |
+| /product/deleteGiftSuitDetailTemplate | [Product.DeleteGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.DeleteGiftSuitDetailTemplate) | [product.DeleteGiftSuitDetailTemplateParams](../services/product/delete_gift_suit_detail_template_gen.go) |
+| /product/detail | [Product.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.Detail) | [product.DetailParams](../services/product/detail_gen.go) |
+| /product/diagnoseCheck | [Product.DiagnoseCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.DiagnoseCheck) | [product.DiagnoseCheckParams](../services/product/diagnose_check_gen.go) |
+| /product/editBuyerLimit | [Product.EditBuyerLimit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.EditBuyerLimit) | [product.EditBuyerLimitParams](../services/product/edit_buyer_limit_gen.go) |
+| /product/editCbProduct | [Product.EditCbProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.EditCbProduct) | [product.EditCbProductParams](../services/product/edit_cb_product_gen.go) |
+| /product/editComponentTemplate | [Product.EditComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.EditComponentTemplate) | [product.EditComponentTemplateParams](../services/product/edit_component_template_gen.go) |
+| /product/editSchema | [Product.EditSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.EditSchema) | [product.EditSchemaParams](../services/product/edit_schema_gen.go) |
+| /product/editV2 | [Product.EditV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.EditV2) | [product.EditV2Params](../services/product/edit_v2_gen.go) |
+| /product/getCascadeValue | [Product.GetCascadeValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetCascadeValue) | [product.GetCascadeValueParams](../services/product/get_cascade_value_gen.go) |
+| /product/getCatePropertyV2 | [Product.GetCatePropertyV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetCatePropertyV2) | [product.GetCatePropertyV2Params](../services/product/get_cate_property_v2_gen.go) |
+| /product/getCategoryPropertyValue | [Product.GetCategoryPropertyValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetCategoryPropertyValue) | [product.GetCategoryPropertyValueParams](../services/product/get_category_property_value_gen.go) |
+| /product/getComponentTemplate | [Product.GetComponentTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetComponentTemplate) | [product.GetComponentTemplateParams](../services/product/get_component_template_gen.go) |
+| /product/getGiftSuitDetailTemplate | [Product.GetGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetGiftSuitDetailTemplate) | [product.GetGiftSuitDetailTemplateParams](../services/product/get_gift_suit_detail_template_gen.go) |
+| /product/getProductShopRule | [Product.GetProductShopRule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetProductShopRule) | [product.GetProductShopRuleParams](../services/product/get_product_shop_rule_gen.go) |
+| /product/getProductUpdateRule | [Product.GetProductUpdateRule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetProductUpdateRule) | [product.GetProductUpdateRuleParams](../services/product/get_product_update_rule_gen.go) |
+| /product/getPublishProductLimit | [Product.GetPublishProductLimit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetPublishProductLimit) | [product.GetPublishProductLimitParams](../services/product/get_publish_product_limit_gen.go) |
+| /product/getRecommendName | [Product.GetRecommendName](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetRecommendName) | [product.GetRecommendNameParams](../services/product/get_recommend_name_gen.go) |
+| /product/getSchema | [Product.GetSchema](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.GetSchema) | [product.GetSchemaParams](../services/product/get_schema_gen.go) |
+| /product/isCategoryMigrateObj | [Product.IsCategoryMigrateObj](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.IsCategoryMigrateObj) | [product.IsCategoryMigrateObjParams](../services/product/is_category_migrate_obj_gen.go) |
+| /product/isv/createProductFromSupplyPlatform | [Product.ISVCreateProductFromSupplyPlatform](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ISVCreateProductFromSupplyPlatform) | [product.ISVCreateProductFromSupplyPlatformParams](../services/product/isv_create_product_from_supply_platform_gen.go) |
+| /product/isv/saveGoodsSupplyStatus | [Product.ISVSaveGoodsSupplyStatus](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ISVSaveGoodsSupplyStatus) | [product.ISVSaveGoodsSupplyStatusParams](../services/product/isv_save_goods_supply_status_gen.go) |
+| /product/isv/scanClue | [Product.ISVScanClue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ISVScanClue) | [product.ISVScanClueParams](../services/product/isv_scan_clue_gen.go) |
+| /product/launchProduct | [Product.LaunchProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.LaunchProduct) | [product.LaunchProductParams](../services/product/launch_product_gen.go) |
+| /product/listChannelProduct | [Product.ListChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ListChannelProduct) | [product.ListChannelProductParams](../services/product/list_channel_product_gen.go) |
+| /product/listGiftSuitDetailTemplate | [Product.ListGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ListGiftSuitDetailTemplate) | [product.ListGiftSuitDetailTemplateParams](../services/product/list_gift_suit_detail_template_gen.go) |
+| /product/listV2 | [Product.ListV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.ListV2) | [product.ListV2Params](../services/product/list_v2_gen.go) |
+| /product/offlineChannelProduct | [Product.OfflineChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.OfflineChannelProduct) | [product.OfflineChannelProductParams](../services/product/offline_channel_product_gen.go) |
+| /product/onlineChannelProduct | [Product.OnlineChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.OnlineChannelProduct) | [product.OnlineChannelProductParams](../services/product/online_channel_product_gen.go) |
+| /product/openAutoSizeTemplateOptimize | [Product.OpenAutoSizeTemplateOptimize](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.OpenAutoSizeTemplateOptimize) | [product.OpenAutoSizeTemplateOptimizeParams](../services/product/open_auto_size_template_optimize_gen.go) |
+| /product/openPropAutoOptimize | [Product.OpenPropAutoOptimize](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.OpenPropAutoOptimize) | [product.OpenPropAutoOptimizeParams](../services/product/open_prop_auto_optimize_gen.go) |
+| /product/previewChannelProduct | [Product.PreviewChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.PreviewChannelProduct) | [product.PreviewChannelProductParams](../services/product/preview_channel_product_gen.go) |
+| /product/publishPreCheck | [Product.PublishPreCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.PublishPreCheck) | [product.PublishPreCheckParams](../services/product/publish_pre_check_gen.go) |
+| /product/qualificationConfig | [Product.QualificationConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QualificationConfig) | [product.QualificationConfigParams](../services/product/qualification_config_gen.go) |
+| /product/qualityDetail | [Product.QualityDetail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QualityDetail) | [product.QualityDetailParams](../services/product/quality_detail_gen.go) |
+| /product/qualityList | [Product.QualityList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QualityList) | [product.QualityListParams](../services/product/quality_list_gen.go) |
+| /product/qualityTask | [Product.QualityTask](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QualityTask) | [product.QualityTaskParams](../services/product/quality_task_gen.go) |
+| /product/queryAutoSizeTemplateOptimizeConfig | [Product.QueryAutoSizeTemplateOptimizeConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QueryAutoSizeTemplateOptimizeConfig) | [product.QueryAutoSizeTemplateOptimizeConfigParams](../services/product/query_auto_size_template_optimize_config_gen.go) |
+| /product/queryPropAutoOptimizeConfig | [Product.QueryPropAutoOptimizeConfig](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.QueryPropAutoOptimizeConfig) | [product.QueryPropAutoOptimizeConfigParams](../services/product/query_prop_auto_optimize_config_gen.go) |
+| /product/recommendProperties | [Product.RecommendProperties](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.RecommendProperties) | [product.RecommendPropertiesParams](../services/product/recommend_properties_gen.go) |
+| /product/removeChannelProduct | [Product.RemoveChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.RemoveChannelProduct) | [product.RemoveChannelProductParams](../services/product/remove_channel_product_gen.go) |
+| /product/salesInherit/permission | [Product.SalesInheritPermission](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SalesInheritPermission) | [product.SalesInheritPermissionParams](../services/product/sales_inherit_permission_gen.go) |
+| /product/salesInherit/submit | [Product.SalesInheritSubmit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SalesInheritSubmit) | [product.SalesInheritSubmitParams](../services/product/sales_inherit_submit_gen.go) |
+| /product/salesInherit/submitList | [Product.SalesInheritSubmitList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SalesInheritSubmitList) | [product.SalesInheritSubmitListParams](../services/product/sales_inherit_submit_list_gen.go) |
+| /product/saveGiftSuitDetailTemplate | [Product.SaveGiftSuitDetailTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SaveGiftSuitDetailTemplate) | [product.SaveGiftSuitDetailTemplateParams](../services/product/save_gift_suit_detail_template_gen.go) |
+| /product/setOffline | [Product.SetOffline](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SetOffline) | [product.SetOfflineParams](../services/product/set_offline_gen.go) |
+| /product/setOnline | [Product.SetOnline](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.SetOnline) | [product.SetOnlineParams](../services/product/set_online_gen.go) |
+| /product/updateChannelProduct | [Product.UpdateChannelProduct](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/product#Service.UpdateChannelProduct) | [product.UpdateChannelProductParams](../services/product/update_channel_product_gen.go) |
 
 ## Promise
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /promise/QueryBenefitTraction | [Promise.QueryBenefitTraction](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/promise#Service.QueryBenefitTraction) | [promise.QueryBenefitTractionParams](../promise/api_gen.go) |
-| /promise/QueryBenefitTractionByProductId | [Promise.QueryBenefitTractionByProductID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/promise#Service.QueryBenefitTractionByProductID) | [promise.QueryBenefitTractionByProductIDParams](../promise/api_gen.go) |
-| /promise/SaveTemplate | [Promise.SaveTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/promise#Service.SaveTemplate) | [promise.SaveTemplateParams](../promise/api_gen.go) |
-| /promise/deliveryList | [Promise.DeliveryList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/promise#Service.DeliveryList) | [promise.DeliveryListParams](../promise/api_gen.go) |
-| /promise/setSkuShipTime | [Promise.SetSKUShipTime](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/promise#Service.SetSKUShipTime) | [promise.SetSKUShipTimeParams](../promise/api_gen.go) |
+| /promise/QueryBenefitTraction | [Promise.QueryBenefitTraction](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/promise#Service.QueryBenefitTraction) | [promise.QueryBenefitTractionParams](../services/promise/query_benefit_traction_gen.go) |
+| /promise/QueryBenefitTractionByProductId | [Promise.QueryBenefitTractionByProductID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/promise#Service.QueryBenefitTractionByProductID) | [promise.QueryBenefitTractionByProductIDParams](../services/promise/query_benefit_traction_by_product_id_gen.go) |
+| /promise/SaveTemplate | [Promise.SaveTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/promise#Service.SaveTemplate) | [promise.SaveTemplateParams](../services/promise/save_template_gen.go) |
+| /promise/deliveryList | [Promise.DeliveryList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/promise#Service.DeliveryList) | [promise.DeliveryListParams](../services/promise/delivery_list_gen.go) |
+| /promise/setSkuShipTime | [Promise.SetSKUShipTime](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/promise#Service.SetSKUShipTime) | [promise.SetSKUShipTimeParams](../services/promise/set_sku_ship_time_gen.go) |
 
 ## Rights
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /rights/info | [Rights.Info](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/rights#Service.Info) | [rights.InfoParams](../rights/api_gen.go) |
+| /rights/info | [Rights.Info](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/rights#Service.Info) | [rights.InfoParams](../services/rights/info_gen.go) |
 
 ## SKU
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /sku/detail | [SKU.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.Detail) | [sku.DetailParams](../sku/api_gen.go) |
-| /sku/editCode | [SKU.EditCode](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.EditCode) | [sku.EditCodeParams](../sku/api_gen.go) |
-| /sku/editPrice | [SKU.EditPrice](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.EditPrice) | [sku.EditPriceParams](../sku/api_gen.go) |
-| /sku/list | [SKU.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.List) | [sku.ListParams](../sku/api_gen.go) |
-| /sku/stockNum | [SKU.StockNum](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.StockNum) | [sku.StockNumParams](../sku/api_gen.go) |
-| /sku/syncStock | [SKU.SyncStock](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.SyncStock) | [sku.SyncStockParams](../sku/api_gen.go) |
-| /sku/syncStockBatch | [SKU.SyncStockBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.SyncStockBatch) | [sku.SyncStockBatchParams](../sku/api_gen.go) |
-| /sku/syncStockBatchMultiProducts | [SKU.SyncStockBatchMultiProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sku#Service.SyncStockBatchMultiProducts) | [sku.SyncStockBatchMultiProductsParams](../sku/api_gen.go) |
+| /sku/detail | [SKU.Detail](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.Detail) | [sku.DetailParams](../services/sku/detail_gen.go) |
+| /sku/editCode | [SKU.EditCode](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.EditCode) | [sku.EditCodeParams](../services/sku/edit_code_gen.go) |
+| /sku/editPrice | [SKU.EditPrice](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.EditPrice) | [sku.EditPriceParams](../services/sku/edit_price_gen.go) |
+| /sku/list | [SKU.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.List) | [sku.ListParams](../services/sku/list_gen.go) |
+| /sku/stockNum | [SKU.StockNum](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.StockNum) | [sku.StockNumParams](../services/sku/stock_num_gen.go) |
+| /sku/syncStock | [SKU.SyncStock](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.SyncStock) | [sku.SyncStockParams](../services/sku/sync_stock_gen.go) |
+| /sku/syncStockBatch | [SKU.SyncStockBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.SyncStockBatch) | [sku.SyncStockBatchParams](../services/sku/sync_stock_batch_gen.go) |
+| /sku/syncStockBatchMultiProducts | [SKU.SyncStockBatchMultiProducts](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sku#Service.SyncStockBatchMultiProducts) | [sku.SyncStockBatchMultiProductsParams](../services/sku/sync_stock_batch_multi_products_gen.go) |
 
 ## SMS
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /sms/batchSend | [SMS.BatchSend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.BatchSend) | [sms.BatchSendParams](../sms/api_gen.go) |
-| /sms/bindSignatures | [SMS.BindSignatures](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.BindSignatures) | [sms.BindSignaturesParams](../sms/api_gen.go) |
-| /sms/bindTrafficDrivingParams | [SMS.BindTrafficDrivingParams](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.BindTrafficDrivingParams) | [sms.BindTrafficDrivingParamsParams](../sms/api_gen.go) |
-| /sms/bulkCreateTobTrafficDrivingLink | [SMS.BulkCreateTobTrafficDrivingLink](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.BulkCreateTobTrafficDrivingLink) | [sms.BulkCreateTobTrafficDrivingLinkParams](../sms/api_gen.go) |
-| /sms/deleteTobTrafficDrivingLink | [SMS.DeleteTobTrafficDrivingLink](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.DeleteTobTrafficDrivingLink) | [sms.DeleteTobTrafficDrivingLinkParams](../sms/api_gen.go) |
-| /sms/getTemplateBizType | [SMS.GetTemplateBizType](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.GetTemplateBizType) | [sms.GetTemplateBizTypeParams](../sms/api_gen.go) |
-| /sms/getTobTrafficDrivingLinkList | [SMS.GetTobTrafficDrivingLinkList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.GetTobTrafficDrivingLinkList) | [sms.GetTobTrafficDrivingLinkListParams](../sms/api_gen.go) |
-| /sms/listSecondTemplate | [SMS.ListSecondTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.ListSecondTemplate) | [sms.ListSecondTemplateParams](../sms/api_gen.go) |
-| /sms/public/template | [SMS.PublicTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.PublicTemplate) | [sms.PublicTemplateParams](../sms/api_gen.go) |
-| /sms/saveSecondPartyAudience | [SMS.SaveSecondPartyAudience](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SaveSecondPartyAudience) | [sms.SaveSecondPartyAudienceParams](../sms/api_gen.go) |
-| /sms/send | [SMS.Send](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.Send) | [sms.SendParams](../sms/api_gen.go) |
-| /sms/sendResult | [SMS.SendResult](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SendResult) | [sms.SendResultParams](../sms/api_gen.go) |
-| /sms/sendSmsTestCode | [SMS.SendSMSTestCode](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SendSMSTestCode) | [sms.SendSMSTestCodeParams](../sms/api_gen.go) |
-| /sms/sign/apply | [SMS.SignApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignApply) | [sms.SignApplyParams](../sms/api_gen.go) |
-| /sms/sign/apply/list | [SMS.SignApplyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignApplyList) | [sms.SignApplyListParams](../sms/api_gen.go) |
-| /sms/sign/apply/revoke | [SMS.SignApplyRevoke](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignApplyRevoke) | [sms.SignApplyRevokeParams](../sms/api_gen.go) |
-| /sms/sign/delete | [SMS.SignDelete](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignDelete) | [sms.SignDeleteParams](../sms/api_gen.go) |
-| /sms/sign/getShopSign | [SMS.SignGetShopSign](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignGetShopSign) | [sms.SignGetShopSignParams](../sms/api_gen.go) |
-| /sms/sign/getVersion | [SMS.SignGetVersion](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignGetVersion) | [sms.SignGetVersionParams](../sms/api_gen.go) |
-| /sms/sign/search | [SMS.SignSearch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.SignSearch) | [sms.SignSearchParams](../sms/api_gen.go) |
-| /sms/template/apply | [SMS.TemplateApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateApply) | [sms.TemplateApplyParams](../sms/api_gen.go) |
-| /sms/template/apply/list | [SMS.TemplateApplyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateApplyList) | [sms.TemplateApplyListParams](../sms/api_gen.go) |
-| /sms/template/bind | [SMS.TemplateBind](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateBind) | [sms.TemplateBindParams](../sms/api_gen.go) |
-| /sms/template/delete | [SMS.TemplateDelete](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateDelete) | [sms.TemplateDeleteParams](../sms/api_gen.go) |
-| /sms/template/revoke | [SMS.TemplateRevoke](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateRevoke) | [sms.TemplateRevokeParams](../sms/api_gen.go) |
-| /sms/template/search | [SMS.TemplateSearch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/sms#Service.TemplateSearch) | [sms.TemplateSearchParams](../sms/api_gen.go) |
+| /sms/batchSend | [SMS.BatchSend](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.BatchSend) | [sms.BatchSendParams](../services/sms/batch_send_gen.go) |
+| /sms/bindSignatures | [SMS.BindSignatures](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.BindSignatures) | [sms.BindSignaturesParams](../services/sms/bind_signatures_gen.go) |
+| /sms/bindTrafficDrivingParams | [SMS.BindTrafficDrivingParams](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.BindTrafficDrivingParams) | [sms.BindTrafficDrivingParamsParams](../services/sms/bind_traffic_driving_params_gen.go) |
+| /sms/bulkCreateTobTrafficDrivingLink | [SMS.BulkCreateTobTrafficDrivingLink](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.BulkCreateTobTrafficDrivingLink) | [sms.BulkCreateTobTrafficDrivingLinkParams](../services/sms/bulk_create_tob_traffic_driving_link_gen.go) |
+| /sms/deleteTobTrafficDrivingLink | [SMS.DeleteTobTrafficDrivingLink](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.DeleteTobTrafficDrivingLink) | [sms.DeleteTobTrafficDrivingLinkParams](../services/sms/delete_tob_traffic_driving_link_gen.go) |
+| /sms/getTemplateBizType | [SMS.GetTemplateBizType](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.GetTemplateBizType) | [sms.GetTemplateBizTypeParams](../services/sms/get_template_biz_type_gen.go) |
+| /sms/getTobTrafficDrivingLinkList | [SMS.GetTobTrafficDrivingLinkList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.GetTobTrafficDrivingLinkList) | [sms.GetTobTrafficDrivingLinkListParams](../services/sms/get_tob_traffic_driving_link_list_gen.go) |
+| /sms/listSecondTemplate | [SMS.ListSecondTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.ListSecondTemplate) | [sms.ListSecondTemplateParams](../services/sms/list_second_template_gen.go) |
+| /sms/public/template | [SMS.PublicTemplate](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.PublicTemplate) | [sms.PublicTemplateParams](../services/sms/public_template_gen.go) |
+| /sms/saveSecondPartyAudience | [SMS.SaveSecondPartyAudience](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SaveSecondPartyAudience) | [sms.SaveSecondPartyAudienceParams](../services/sms/save_second_party_audience_gen.go) |
+| /sms/send | [SMS.Send](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.Send) | [sms.SendParams](../services/sms/send_gen.go) |
+| /sms/sendResult | [SMS.SendResult](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SendResult) | [sms.SendResultParams](../services/sms/send_result_gen.go) |
+| /sms/sendSmsTestCode | [SMS.SendSMSTestCode](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SendSMSTestCode) | [sms.SendSMSTestCodeParams](../services/sms/send_sms_test_code_gen.go) |
+| /sms/sign/apply | [SMS.SignApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignApply) | [sms.SignApplyParams](../services/sms/sign_apply_gen.go) |
+| /sms/sign/apply/list | [SMS.SignApplyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignApplyList) | [sms.SignApplyListParams](../services/sms/sign_apply_list_gen.go) |
+| /sms/sign/apply/revoke | [SMS.SignApplyRevoke](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignApplyRevoke) | [sms.SignApplyRevokeParams](../services/sms/sign_apply_revoke_gen.go) |
+| /sms/sign/delete | [SMS.SignDelete](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignDelete) | [sms.SignDeleteParams](../services/sms/sign_delete_gen.go) |
+| /sms/sign/getShopSign | [SMS.SignGetShopSign](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignGetShopSign) | [sms.SignGetShopSignParams](../services/sms/sign_get_shop_sign_gen.go) |
+| /sms/sign/getVersion | [SMS.SignGetVersion](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignGetVersion) | [sms.SignGetVersionParams](../services/sms/sign_get_version_gen.go) |
+| /sms/sign/search | [SMS.SignSearch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.SignSearch) | [sms.SignSearchParams](../services/sms/sign_search_gen.go) |
+| /sms/template/apply | [SMS.TemplateApply](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateApply) | [sms.TemplateApplyParams](../services/sms/template_apply_gen.go) |
+| /sms/template/apply/list | [SMS.TemplateApplyList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateApplyList) | [sms.TemplateApplyListParams](../services/sms/template_apply_list_gen.go) |
+| /sms/template/bind | [SMS.TemplateBind](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateBind) | [sms.TemplateBindParams](../services/sms/template_bind_gen.go) |
+| /sms/template/delete | [SMS.TemplateDelete](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateDelete) | [sms.TemplateDeleteParams](../services/sms/template_delete_gen.go) |
+| /sms/template/revoke | [SMS.TemplateRevoke](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateRevoke) | [sms.TemplateRevokeParams](../services/sms/template_revoke_gen.go) |
+| /sms/template/search | [SMS.TemplateSearch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/sms#Service.TemplateSearch) | [sms.TemplateSearchParams](../services/sms/template_search_gen.go) |
 
 ## SPI
 
 | 验签方法 | 请求 | 响应数据 |
 |---|---|---|
-| [SPI.DemoSPI](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.DemoSPI) | DemoSPIParams | DemoSPIResult |
-| [SPI.TopupCreateOrderPreCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupCreateOrderPreCheck) | TopupCreateOrderPreCheckParams | TopupCreateOrderPreCheckResult |
-| [SPI.TopupQueryOrderInfoForCreateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupQueryOrderInfoForCreateOrder) | TopupQueryOrderInfoForCreateOrderParams | TopupQueryOrderInfoForCreateOrderResult |
-| [SPI.TopupCancel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupCancel) | TopupCancelParams | TopupCancelResult |
-| [SPI.TopupNotify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupNotify) | TopupNotifyParams | TopupNotifyResult |
-| [SPI.TopupQuery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupQuery) | TopupQueryParams | TopupQueryResult |
+| [SPI.DemoSPI](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.DemoSPI) | [DemoSPIParams](../spi/demo_spi_gen.go) | DemoSPIResult |
+| [SPI.TopupCreateOrderPreCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupCreateOrderPreCheck) | [TopupCreateOrderPreCheckParams](../spi/topup_create_order_pre_check_gen.go) | TopupCreateOrderPreCheckResult |
+| [SPI.TopupQueryOrderInfoForCreateOrder](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupQueryOrderInfoForCreateOrder) | [TopupQueryOrderInfoForCreateOrderParams](../spi/topup_query_order_info_for_create_order_gen.go) | TopupQueryOrderInfoForCreateOrderResult |
+| [SPI.TopupCancel](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupCancel) | [TopupCancelParams](../spi/topup_cancel_gen.go) | TopupCancelResult |
+| [SPI.TopupNotify](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupNotify) | [TopupNotifyParams](../spi/topup_notify_gen.go) | TopupNotifyResult |
+| [SPI.TopupQuery](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spi#Service.TopupQuery) | [TopupQueryParams](../spi/topup_query_gen.go) | TopupQueryResult |
 
 ## SPU
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /spu/QuerySpu | [SPU.QuerySPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.QuerySPU) | [spu.QuerySPUParams](../spu/api_gen.go) |
-| /spu/addShopSpu | [SPU.AddShopSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.AddShopSPU) | [spu.AddShopSPUParams](../spu/api_gen.go) |
-| /spu/batchUploadImg | [SPU.BatchUploadImg](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.BatchUploadImg) | [spu.BatchUploadImgParams](../spu/api_gen.go) |
-| /spu/createSpu | [SPU.CreateSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.CreateSPU) | [spu.CreateSPUParams](../spu/api_gen.go) |
-| /spu/getAuditInfo | [SPU.GetAuditInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetAuditInfo) | [spu.GetAuditInfoParams](../spu/api_gen.go) |
-| /spu/getKeyPropertyByCid | [SPU.GetKeyPropertyByCid](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetKeyPropertyByCid) | [spu.GetKeyPropertyByCidParams](../spu/api_gen.go) |
-| /spu/getSpu | [SPU.GetSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetSPU) | [spu.GetSPUParams](../spu/api_gen.go) |
-| /spu/getSpuInfoBySpuId | [SPU.GetSPUInfoBySPUID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetSPUInfoBySPUID) | [spu.GetSPUInfoBySPUIDParams](../spu/api_gen.go) |
-| /spu/getSpuRule | [SPU.GetSPURule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetSPURule) | [spu.GetSPURuleParams](../spu/api_gen.go) |
-| /spu/getSpuTpl | [SPU.GetSPUTpl](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.GetSPUTpl) | [spu.GetSPUTplParams](../spu/api_gen.go) |
-| /spu/queryBookNameByISBN | [SPU.QueryBookNameByISBN](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/spu#Service.QueryBookNameByISBN) | [spu.QueryBookNameByISBNParams](../spu/api_gen.go) |
+| /spu/QuerySpu | [SPU.QuerySPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.QuerySPU) | [spu.QuerySPUParams](../services/spu/query_spu_gen.go) |
+| /spu/addShopSpu | [SPU.AddShopSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.AddShopSPU) | [spu.AddShopSPUParams](../services/spu/add_shop_spu_gen.go) |
+| /spu/batchUploadImg | [SPU.BatchUploadImg](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.BatchUploadImg) | [spu.BatchUploadImgParams](../services/spu/batch_upload_img_gen.go) |
+| /spu/createSpu | [SPU.CreateSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.CreateSPU) | [spu.CreateSPUParams](../services/spu/create_spu_gen.go) |
+| /spu/getAuditInfo | [SPU.GetAuditInfo](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetAuditInfo) | [spu.GetAuditInfoParams](../services/spu/get_audit_info_gen.go) |
+| /spu/getKeyPropertyByCid | [SPU.GetKeyPropertyByCid](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetKeyPropertyByCid) | [spu.GetKeyPropertyByCidParams](../services/spu/get_key_property_by_cid_gen.go) |
+| /spu/getSpu | [SPU.GetSPU](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetSPU) | [spu.GetSPUParams](../services/spu/get_spu_gen.go) |
+| /spu/getSpuInfoBySpuId | [SPU.GetSPUInfoBySPUID](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetSPUInfoBySPUID) | [spu.GetSPUInfoBySPUIDParams](../services/spu/get_spu_info_by_spuid_gen.go) |
+| /spu/getSpuRule | [SPU.GetSPURule](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetSPURule) | [spu.GetSPURuleParams](../services/spu/get_spu_rule_gen.go) |
+| /spu/getSpuTpl | [SPU.GetSPUTpl](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.GetSPUTpl) | [spu.GetSPUTplParams](../services/spu/get_spu_tpl_gen.go) |
+| /spu/queryBookNameByISBN | [SPU.QueryBookNameByISBN](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/spu#Service.QueryBookNameByISBN) | [spu.QueryBookNameByISBNParams](../services/spu/query_book_name_by_isbn_gen.go) |
 
 ## Security
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /security/batchReportOrderSecurityEvent | [Security.BatchReportOrderSecurityEvent](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/security#Service.BatchReportOrderSecurityEvent) | [security.BatchReportOrderSecurityEventParams](../security/api_gen.go) |
+| /security/batchReportOrderSecurityEvent | [Security.BatchReportOrderSecurityEvent](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/security#Service.BatchReportOrderSecurityEvent) | [security.BatchReportOrderSecurityEventParams](../services/security/batch_report_order_security_event_gen.go) |
 
 ## Shop
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /shop/brandList | [Shop.BrandList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/shop#Service.BrandList) | [shop.BrandListParams](../shop/api_gen.go) |
-| /shop/getExperienceScore | [Shop.GetExperienceScore](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/shop#Service.GetExperienceScore) | [shop.GetExperienceScoreParams](../shop/api_gen.go) |
-| /shop/getShopCategory | [Shop.GetShopCategory](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/shop#Service.GetShopCategory) | [shop.GetShopCategoryParams](../shop/api_gen.go) |
-| /shop/reputation | [Shop.Reputation](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/shop#Service.Reputation) | [shop.ReputationParams](../shop/api_gen.go) |
+| /shop/brandList | [Shop.BrandList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/shop#Service.BrandList) | [shop.BrandListParams](../services/shop/brand_list_gen.go) |
+| /shop/getExperienceScore | [Shop.GetExperienceScore](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/shop#Service.GetExperienceScore) | [shop.GetExperienceScoreParams](../services/shop/get_experience_score_gen.go) |
+| /shop/getShopCategory | [Shop.GetShopCategory](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/shop#Service.GetShopCategory) | [shop.GetShopCategoryParams](../services/shop/get_shop_category_gen.go) |
+| /shop/reputation | [Shop.Reputation](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/shop#Service.Reputation) | [shop.ReputationParams](../services/shop/reputation_gen.go) |
 
 ## SupplyCenter
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /supplyCenter/cargo/getCategoryPropertyValue | [SupplyCenter.CargoGetCategoryPropertyValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/supplycenter#Service.CargoGetCategoryPropertyValue) | [supplycenter.CargoGetCategoryPropertyValueParams](../supplycenter/api_gen.go) |
+| /supplyCenter/cargo/getCategoryPropertyValue | [SupplyCenter.CargoGetCategoryPropertyValue](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/supplycenter#Service.CargoGetCategoryPropertyValue) | [supplycenter.CargoGetCategoryPropertyValueParams](../services/supplycenter/cargo_get_category_property_value_gen.go) |
 
 ## Test
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /test/apiMetaCheck | [Test.APIMetaCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/test#Service.APIMetaCheck) | [test.APIMetaCheckParams](../test/api_gen.go) |
+| /test/apiMetaCheck | [Test.APIMetaCheck](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/test#Service.APIMetaCheck) | [test.APIMetaCheckParams](../services/test/api_meta_check_gen.go) |
 
 ## Topup
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /topup/accountTemplateList | [Topup.AccountTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.AccountTemplateList) | [topup.AccountTemplateListParams](../topup/api_gen.go) |
-| /topup/orderQueryCUC | [Topup.OrderQueryCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.OrderQueryCUC) | [topup.OrderQueryCUCParams](../topup/api_gen.go) |
-| /topup/productActionCUC | [Topup.ProductActionCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.ProductActionCUC) | [topup.ProductActionCUCParams](../topup/api_gen.go) |
-| /topup/refundNoticeCUC | [Topup.RefundNoticeCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.RefundNoticeCUC) | [topup.RefundNoticeCUCParams](../topup/api_gen.go) |
-| /topup/result | [Topup.Result](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.Result) | [topup.ResultParams](../topup/api_gen.go) |
-| /topup/resultCUC | [Topup.ResultCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/topup#Service.ResultCUC) | [topup.ResultCUCParams](../topup/api_gen.go) |
+| /topup/accountTemplateList | [Topup.AccountTemplateList](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.AccountTemplateList) | [topup.AccountTemplateListParams](../services/topup/account_template_list_gen.go) |
+| /topup/orderQueryCUC | [Topup.OrderQueryCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.OrderQueryCUC) | [topup.OrderQueryCUCParams](../services/topup/order_query_cuc_gen.go) |
+| /topup/productActionCUC | [Topup.ProductActionCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.ProductActionCUC) | [topup.ProductActionCUCParams](../services/topup/product_action_cuc_gen.go) |
+| /topup/refundNoticeCUC | [Topup.RefundNoticeCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.RefundNoticeCUC) | [topup.RefundNoticeCUCParams](../services/topup/refund_notice_cuc_gen.go) |
+| /topup/result | [Topup.Result](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.Result) | [topup.ResultParams](../services/topup/result_gen.go) |
+| /topup/resultCUC | [Topup.ResultCUC](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/topup#Service.ResultCUC) | [topup.ResultCUCParams](../services/topup/result_cuc_gen.go) |
 
 ## Warehouse
 
 | 路径 | 方法 | 参数 |
 |---|---|---|
-| /warehouse/create | [Warehouse.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.Create) | [warehouse.CreateParams](../warehouse/api_gen.go) |
-| /warehouse/createBatch | [Warehouse.CreateBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.CreateBatch) | [warehouse.CreateBatchParams](../warehouse/api_gen.go) |
-| /warehouse/createV2 | [Warehouse.CreateV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.CreateV2) | [warehouse.CreateV2Params](../warehouse/api_gen.go) |
-| /warehouse/edit | [Warehouse.Edit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.Edit) | [warehouse.EditParams](../warehouse/api_gen.go) |
-| /warehouse/info | [Warehouse.Info](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.Info) | [warehouse.InfoParams](../warehouse/api_gen.go) |
-| /warehouse/list | [Warehouse.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.List) | [warehouse.ListParams](../warehouse/api_gen.go) |
-| /warehouse/removeAddr | [Warehouse.RemoveAddr](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.RemoveAddr) | [warehouse.RemoveAddrParams](../warehouse/api_gen.go) |
-| /warehouse/setAddr | [Warehouse.SetAddr](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.SetAddr) | [warehouse.SetAddrParams](../warehouse/api_gen.go) |
-| /warehouse/setAddrBatch | [Warehouse.SetAddrBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.SetAddrBatch) | [warehouse.SetAddrBatchParams](../warehouse/api_gen.go) |
-| /warehouse/setPriority | [Warehouse.SetPriority](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/warehouse#Service.SetPriority) | [warehouse.SetPriorityParams](../warehouse/api_gen.go) |
+| /warehouse/create | [Warehouse.Create](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.Create) | [warehouse.CreateParams](../services/warehouse/create_gen.go) |
+| /warehouse/createBatch | [Warehouse.CreateBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.CreateBatch) | [warehouse.CreateBatchParams](../services/warehouse/create_batch_gen.go) |
+| /warehouse/createV2 | [Warehouse.CreateV2](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.CreateV2) | [warehouse.CreateV2Params](../services/warehouse/create_v2_gen.go) |
+| /warehouse/edit | [Warehouse.Edit](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.Edit) | [warehouse.EditParams](../services/warehouse/edit_gen.go) |
+| /warehouse/info | [Warehouse.Info](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.Info) | [warehouse.InfoParams](../services/warehouse/info_gen.go) |
+| /warehouse/list | [Warehouse.List](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.List) | [warehouse.ListParams](../services/warehouse/list_gen.go) |
+| /warehouse/removeAddr | [Warehouse.RemoveAddr](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.RemoveAddr) | [warehouse.RemoveAddrParams](../services/warehouse/remove_addr_gen.go) |
+| /warehouse/setAddr | [Warehouse.SetAddr](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.SetAddr) | [warehouse.SetAddrParams](../services/warehouse/set_addr_gen.go) |
+| /warehouse/setAddrBatch | [Warehouse.SetAddrBatch](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.SetAddrBatch) | [warehouse.SetAddrBatchParams](../services/warehouse/set_addr_batch_gen.go) |
+| /warehouse/setPriority | [Warehouse.SetPriority](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang/services/warehouse#Service.SetPriority) | [warehouse.SetPriorityParams](../services/warehouse/set_priority_gen.go) |

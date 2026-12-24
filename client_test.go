@@ -13,9 +13,9 @@ import (
 	"time"
 
 	doudian "github.com/whalesky-labs/doudian-sdk-golang"
-	"github.com/whalesky-labs/doudian-sdk-golang/aftersale"
-	"github.com/whalesky-labs/doudian-sdk-golang/order"
-	"github.com/whalesky-labs/doudian-sdk-golang/product"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/aftersale"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/order"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/product"
 )
 
 type roundTrip func(*http.Request) (*http.Response, error)

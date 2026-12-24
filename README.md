@@ -67,7 +67,7 @@ import (
 	"time"
 
 	doudian "github.com/whalesky-labs/doudian-sdk-golang"
-	"github.com/whalesky-labs/doudian-sdk-golang/order"
+	"github.com/whalesky-labs/doudian-sdk-golang/services/order"
 )
 
 func main() {
