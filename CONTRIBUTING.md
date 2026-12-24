@@ -2,11 +2,11 @@
 
 ## 开发和验证
 
-需要 Go 1.24 或更高版本。使用 `make example` 运行离线授权与订单查询。`make check` 校验模块依赖、格式、编译、静态检查和竞态测试。Windows 环境可使用 Makefile 中的 Go 命令。
+需要 Go 1.24 或更高版本。使用 `make example` 运行授权、订单列表、详情和 Webhook 四个离线示例。`make check` 校验模块依赖、格式、编译、静态检查和竞态测试。Windows 环境可使用 Makefile 中的 Go 命令。
 
 - 共享请求和响应逻辑位于 [internal/api](internal/api)。请求只发送一次，调用方按接口的幂等语义决定重试策略。
 - [auth/token.go](auth/token.go) 封装授权流程。[webhook](webhook) 处理消息推送，[spi](spi) 处理平台调用服务商的请求。应用负责业务应答、防重和凭据存储。
-- [cmd/sdkgen](cmd/sdkgen) 使用 Go AST 解析官方 SDK，生成各分组的 `api_gen.go`、根客户端、上游版本和[接口索引](docs/api.md)。调整命名、类型、路径映射时修改生成器，并增加对应的测试用例。
+- [cmd/sdkgen](cmd/sdkgen) 使用 Go AST 解析官方 SDK，生成 [services/](services/) 下的业务包、[auth/](auth/) 和 [spi/](spi/) 的接口、根客户端、上游版本和[接口索引](docs/api.md)。每个接口的参数、结果和方法位于同一个 `*_gen.go` 文件中，例如 [订单列表](services/order/search_list_gen.go)。`service_gen.go` 包含包说明和服务类型。调整命名、类型、路径映射时修改生成器，并增加对应的测试用例。
 
 ## 导入新版官方 SDK
 
@@ -17,6 +17,8 @@ make generate SDK_SOURCE=../sdk-golang
 make check-generated SDK_SOURCE=../sdk-golang
 make check
 ```
+
+生成器会清理带有 sdkgen 标记的过期接口文件。手写扩展放在独立的 `.go` 文件中，例如 [授权辅助方法](auth/token.go)。
 
 生成器按接口路径分组，保留字段注释和 JSON 名称。对照 `git status` 与 `git diff` 检查新增和删除的分组、字段类型、可选性、接口索引及上游版本。接口数量变化时同步更新 `catalog_test.go` 中的基线。`check-generated` 仅比较文件，发现差异时返回非零状态。
 
