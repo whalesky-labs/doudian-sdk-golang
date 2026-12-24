@@ -21,3 +21,6 @@ test:
 
 example:
 	go run ./examples/quickstart
+	go run ./examples/auth
+	go run ./examples/order
+	go run ./examples/webhook
