@@ -12,6 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/whalesky-labs/doudian-sdk-golang/actions/workflows/ci.yml"><img src="https://github.com/whalesky-labs/doudian-sdk-golang/actions/workflows/ci.yml/badge.svg?branch=main" alt="main 分支构建与测试"></a>
+  <a href="https://github.com/whalesky-labs/doudian-sdk-golang/releases/latest"><img src="https://img.shields.io/github/v/release/whalesky-labs/doudian-sdk-golang" alt="最新版本"></a>
+  <a href="https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang"><img src="https://pkg.go.dev/badge/github.com/whalesky-labs/doudian-sdk-golang.svg" alt="Go Reference"></a>
   <a href="go.mod"><img src="https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go&amp;logoColor=white" alt="Go 1.24 及以上"></a>
   <a href="docs/api.md"><img src="https://img.shields.io/badge/OpenAPI-v2-111827" alt="抖店 OpenAPI v2"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E" alt="MIT 许可证"></a>
@@ -54,13 +56,13 @@ go run ./examples/quickstart
 
 ## 安装
 
-在使用 Go Modules 的应用项目中执行以下命令。
+在使用 Go Modules 的应用项目中安装最新版本。
 
 ```sh
-go get github.com/whalesky-labs/doudian-sdk-golang
+go get github.com/whalesky-labs/doudian-sdk-golang@latest
 ```
 
-下方订单示例使用 `services/order`。如果当前安装的版本仍采用顶层 `order` 包，可按以下步骤使用本地重构版源码。
+如需固定版本，可执行 `go get github.com/whalesky-labs/doudian-sdk-golang@v0.1.0`。下方示例使用 `v0.1.0` 引入的 `services/order` 导入路径。[版本发布记录](https://github.com/whalesky-labs/doudian-sdk-golang/releases) · [Go API 文档](https://pkg.go.dev/github.com/whalesky-labs/doudian-sdk-golang)
 
 <details>
 <summary>从本地源码创建示例项目</summary>
