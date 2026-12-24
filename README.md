@@ -49,6 +49,8 @@ go get github.com/whalesky-labs/doudian-sdk-golang
 
 ## 快速开始
 
+在 SDK 仓库根目录执行 `go run ./examples/quickstart`，即可用本地模拟数据体验店铺授权和订单查询。[离线示例源码](examples/quickstart/main.go)
+
 将应用的 App Key、App Secret 和已授权店铺的 Access Token 分别写入环境变量 `DOUDIAN_APP_KEY`、`DOUDIAN_APP_SECRET` 和 `DOUDIAN_ACCESS_TOKEN`。首次接入可通过[店铺授权](#店铺授权)获取令牌。
 
 将下面的代码保存为 `main.go`，执行 `go run .` 即可查询最近一小时创建的订单，输出订单总数和第一页的订单号。
@@ -131,3 +133,9 @@ func main() {
 
 - **Webhook** `client.Webhook.Parse(r)` 验签后返回 `[]webhook.Message`。用 `msg.IsVerification()` 识别验证消息，按事件类型解析 `msg.Data`。应用负责消息去重和应答。[消息结构](webhook/webhook.go)
 - **SPI** 根据[接口索引](docs/api.md#spi)选择方法，例如 `client.SPI.TopupQuery(r)`。验签成功后会返回对应的参数指针，业务处理结果可用 `spi.Response[T]` 封装。[响应结构](spi/service.go)
+
+## 维护与许可
+
+导入新版接口、重新生成代码和运行测试的步骤见[贡献指南](CONTRIBUTING.md)。版本变化见[更新记录](CHANGELOG.md)。
+
+本项目原创代码采用 [MIT 许可证](LICENSE)。接口定义及字段说明的来源见 [NOTICE](NOTICE)。

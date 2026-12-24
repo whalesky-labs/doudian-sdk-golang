@@ -1,0 +1,7 @@
+The MIT license in LICENSE applies to original contributions to this project.
+
+The API and SPI schemas, field descriptions and endpoint paths in generated
+files originate from the DouDian Open Platform Go SDK. The source package
+version is recorded in internal/api/version_gen.go. Rights in third-party
+material remain with the respective rights holders. Use and redistribution
+of that material are subject to the applicable upstream terms.
